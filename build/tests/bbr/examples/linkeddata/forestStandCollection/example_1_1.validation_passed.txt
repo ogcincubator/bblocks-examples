@@ -1,5 +1,5 @@
 Validation report for ogc.bbr.examples.linkeddata.forestStandCollection - Forest Stand Feature Collection
-Generated 2026-11-09T11:36:56.688929+00:00
+Generated 2026-11-30T11:12:56.451887+00:00
 === Files ===
 Using examples/feature.json from examples
 JSON-LD context is present - uplifting
@@ -16,24 +16,24 @@ Using SHACL closure graph sources (declared closures, ontologies and RDF data re
  - /github/workspace/_sources/linkeddata/forest-ontology/ontology.ttl
 Validation result for _sources/linkeddata/forestStandFeature/shapes.shacl: no results
 Focus nodes for _sources/linkeddata/forestStandFeature/shapes.shacl:
- - Shape <https://example.com/focal/feature-lesniTyp>: _:N58895976e77f4b5bbf3d85bdd65a849d,_:N1452523c3bdb49e88491f505b0fa24cc,_:Nfb85011159484769acb691ced2c6cdd1,_:N925246b7d12747ef83eec241762a77de,_:Nbfceab9190ca48c5a865e2d916efc082,_:N708465e758714b26a958be0bb6620dd1,_:N846673242ad14bb5919826ae784f25ff,_:N43e933e247d1467da0c9bec74dfe0d5c,_:Nf21311656a7041ad96ed5b773697730e,_:Na48dc8e5d5a24a72a80ee22873fbfdbb,_:N875ab694cc9f4005a0572600144b25a5,_:Nc94acd0d29654aaaa5f0257782f8310d,_:Nb720a2c5ddb54668a28f87981b8b2412
+ - Shape <https://example.com/focal/feature-lesniTyp>: _:N3cbf9e23c2864c55bf7705af68aa93e5,_:N3e3f96f5a9b146de8fca1c727a453664,_:Nbc3eee2293ac44fbb4287be20363c961,_:N58a189b4afda427a8e5b38f5435763a0,_:N9022a81d439840dc8513387a795322c6,_:Ne71d1a947ddb45a488b9d32f84faaa78,_:N597baafae2824fe2978d45e50ad91aa2,_:N312d6ef64c8244dba79e084d3ad85adb,_:N8b7dd9d8af93446085cedae257066bdd,_:N3bb468262ecb4ffba2c477adbe201e02,_:Ndef12c055fea446d80bf7c376ab8a8c4,_:Na47b7648bbee4dbb8be26d316a03d762,_:Naf62bbcbf977418d9c9551a583613f66
 
 Validation result for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl: no results
 Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:
  - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
- - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
- - Shape geojson:GeometryShape: *none*
- - Shape geojson:FeatureShape: _:N58895976e77f4b5bbf3d85bdd65a849d,_:N1452523c3bdb49e88491f505b0fa24cc,_:Nfb85011159484769acb691ced2c6cdd1,_:N925246b7d12747ef83eec241762a77de,_:Nbfceab9190ca48c5a865e2d916efc082,_:N708465e758714b26a958be0bb6620dd1,_:N846673242ad14bb5919826ae784f25ff,_:N43e933e247d1467da0c9bec74dfe0d5c,_:Nf21311656a7041ad96ed5b773697730e,_:Na48dc8e5d5a24a72a80ee22873fbfdbb,_:N875ab694cc9f4005a0572600144b25a5,_:Nc94acd0d29654aaaa5f0257782f8310d,_:Nb720a2c5ddb54668a28f87981b8b2412
  - Shape geojson:LinkShape: *none*
+ - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
+ - Shape geojson:FeatureShape: _:N3cbf9e23c2864c55bf7705af68aa93e5,_:N3e3f96f5a9b146de8fca1c727a453664,_:Nbc3eee2293ac44fbb4287be20363c961,_:N58a189b4afda427a8e5b38f5435763a0,_:N9022a81d439840dc8513387a795322c6,_:Ne71d1a947ddb45a488b9d32f84faaa78,_:N597baafae2824fe2978d45e50ad91aa2,_:N312d6ef64c8244dba79e084d3ad85adb,_:N8b7dd9d8af93446085cedae257066bdd,_:N3bb468262ecb4ffba2c477adbe201e02,_:Ndef12c055fea446d80bf7c376ab8a8c4,_:Na47b7648bbee4dbb8be26d316a03d762,_:Naf62bbcbf977418d9c9551a583613f66
+ - Shape geojson:GeometryShape: *none*
 
 Validation result for https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl: no results
 Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl:
+ - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
+ - Shape geojson:LinkShape: *none*
+ - Shape geojson:FeatureCollectionShape: _:N126e60a98a38415f91c6bbf005fb5a83
+ - Shape geojson:FeatureShape: *none*
  - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
  - Shape geojson:GeometryShape: *none*
- - Shape geojson:FeatureShape: *none*
- - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
- - Shape geojson:FeatureCollectionShape: _:Ndd4744f634e54de590843c709011b479
- - Shape geojson:LinkShape: *none*
 
 === End SHACL ===
 

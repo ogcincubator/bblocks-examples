@@ -1,5 +1,5 @@
 Validation report for ogc.bbr.examples.linkeddata.forestStandFeature - Semantic Feature
-Generated 2026-11-09T11:36:42.249727+00:00
+Generated 2026-11-30T11:12:52.772268+00:00
 === General ===
 Test was expected to fail and it did.
 === End General ===
@@ -55,7 +55,7 @@ Failed validating 'required' in schema[0]['allOf'][1]['properties']['properties'
      'x-bblocks-metadata': {'itemIdentifier': 'ogc.bbr.examples.linkeddata.forestStandProperties',
                             'register': 'https://ogcincubator.github.io/bblocks-examples/build/register.json',
                             'version': '0.1',
-                            'dateOfLastChange': '2026-11-09'}}
+                            'dateOfLastChange': '2026-11-04'}}
 
 On instance['properties']:
     {'LES_OBL': 8,
@@ -81,19 +81,19 @@ Validation result for _sources/linkeddata/forestStandFeature/shapes.shacl: 1 vio
 ** Validation error **
 Violation (sh:MinCountConstraintComponent):
   Source shape: <https://example.com/focal/feature-lesniTyp>/sh:property "lesniTyp" (path focal-prop:lesniTyp)
-  Focus node: _:N99328fe7ae364cbebcffd88af10daa1f
+  Focus node: _:Nd6aca08a823448aaa2df2bbdf72bf4ac
   Result path: focal-prop:lesniTyp
   Message: Every geojson:Feature must have at least one focal-prop:lesniTyp whose value is an IRI resource.
 Focus nodes for _sources/linkeddata/forestStandFeature/shapes.shacl:
- - Shape <https://example.com/focal/feature-lesniTyp>: _:N99328fe7ae364cbebcffd88af10daa1f
+ - Shape <https://example.com/focal/feature-lesniTyp>: _:Nd6aca08a823448aaa2df2bbdf72bf4ac
 
 Validation result for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl: no results
 Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:
  - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
- - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
- - Shape geojson:GeometryShape: *none*
- - Shape geojson:FeatureShape: _:N99328fe7ae364cbebcffd88af10daa1f
  - Shape geojson:LinkShape: *none*
+ - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
+ - Shape geojson:FeatureShape: _:Nd6aca08a823448aaa2df2bbdf72bf4ac
+ - Shape geojson:GeometryShape: *none*
 
 === End SHACL ===
 

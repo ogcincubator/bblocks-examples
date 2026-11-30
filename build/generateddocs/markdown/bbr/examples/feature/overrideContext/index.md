@@ -103,7 +103,7 @@ x-bblocks-metadata:
   itemIdentifier: ogc.bbr.examples.feature.overrideContext
   register: https://ogcincubator.github.io/bblocks-examples/build/register.json
   version: '1.0'
-  dateOfLastChange: '2026-11-09'
+  dateOfLastChange: '2026-09-18'
 
 ```
 

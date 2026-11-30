@@ -168,10 +168,6 @@
         "@id": "prof:hasResource",
         "@type": "@id"
       },
-      "rdfData": {
-        "@id": "prof:hasResource",
-        "@type": "@id"
-      },
       "links": {
         "@id": "prof:hasResource",
         "@context": "https://opengeospatial.github.io/bblocks/annotated-schemas/ogc-utils/json-link/context.jsonld"
@@ -200,6 +196,9 @@
           "validation": "role:validation",
           "vocabulary": "role:vocabulary",
           "data": "role:data",
+          "requirements": "role:requirements",
+          "terms": "role:terms",
+          "references": "role:references",
           "ref": {
             "@id": "prof:hasArtifact",
             "@type": "@id"
@@ -218,12 +217,12 @@
   "abstract": "This register provides a collection of **examples** designed to illustrate capabilities and implementation patterns for [Building Blocks (see more)](https://ogcincubator.github.io/bblocks-docs). \n\n*These buildings blocks may be copied and edited into a new repository based on the [template](https://github.com/opengeospatial/bblock-template) - but should not be referenced and extended for reuse*\n",
   "description": "The aim of the highlighted examples is to illustrate implementation patterns for reusing OGC building blocks. The emphasis is on typical requirements to extend or constrain generic or abstract models such as OGC API Features, Observations etc. \n\nOther examples will illustrate different possible ways to use the Building Block machinery to semantically annotate externally defines schemas, develop and test logical constraints, or simply test examples using a published specification.\n\nMore complex examples will include transformation testing - testing a format can be transformed into a related structure and/or data model.\n\nThe `imports` list also shows both ways to reference another register: a plain `register.json` URL, and the `@org/register` alias form resolved against the [OGC Blocks meta-registry](https://w3id.org/ogc/bblocks/meta-register.json).\n",
   "sparqlEndpoint": "https://defs-dev.opengis.net/fuseki/query",
-  "modified": "2026-11-09T11:36:18.427968",
+  "modified": "2026-11-30T11:12:23.499876",
   "tooling": {
     "bblocks-postprocess": {
-      "commitId": "\"30cc671e1f386018056691d7eb88d1863829e3f4",
-      "shortCommitId": "\"30cc67",
-      "date": "2026-11-09T11:33:18+00:00\""
+      "commitId": "\"9d45fe231ef0796be68084520c3aeac01c156375",
+      "shortCommitId": "\"9d45fe",
+      "date": "2026-11-30T11:09:24+00:00\""
     }
   },
   "gitRepository": "https://github.com/ogcincubator/bblocks-examples",
@@ -380,7 +379,7 @@
     }
   ],
   "x-sampleBuildPlugin": {
-    "processedAt": "2026-11-09T11:39:52.043250+00:00",
+    "processedAt": "2026-11-30T11:13:30.510169+00:00",
     "bblockCount": 28
   },
   "@type": [
@@ -399,7 +398,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-09-18",
       "sources": [
         {
           "title": "Semantic Sensor Network Ontology",
@@ -456,7 +455,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.feature.propertySet",
@@ -469,7 +468,6 @@
       "skos:prefLabel": "Example property set for Features",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -485,7 +483,7 @@
       "itemClass": "model",
       "register": "ogc-building-block-register",
       "version": "0.1",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-09-18",
       "tags": [
         "ontology",
         "forestry"
@@ -514,7 +512,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.linkeddata.forest-ontology",
@@ -528,7 +526,6 @@
       "ldContext": null,
       "schema": null,
       "openAPIDocument": null,
-      "rdfData": [],
       "dependsOn": null,
       "isProfileOf": null,
       "isDescribedBy": null,
@@ -545,7 +542,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2025-12-22",
       "maturity": "development",
       "tags": [
         "examples",
@@ -586,7 +583,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.ogcapi.processes.schemas.buffer-geometry.outputSchema",
@@ -600,7 +597,6 @@
       "ldContext": null,
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "dependsOn": null,
       "isProfileOf": null,
       "isDescribedBy": null,
@@ -617,7 +613,7 @@
       "dateTimeAddition": "2026-09-18T00:00:00Z",
       "itemClass": "schema",
       "version": "0.1",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-09-18",
       "group": "Validation & Transforms",
       "tags": [
         "plugins",
@@ -641,7 +637,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.plugins.tab-plugin-demo",
@@ -656,7 +652,6 @@
       "schema": null,
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "dependsOn": null,
       "isProfileOf": null,
       "isDescribedBy": null,
@@ -674,7 +669,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-09-23",
       "sources": [
         {
           "title": "SKOS Simple Knowledge Organization System Reference",
@@ -730,7 +725,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.semantic-uplift.override-binding.base",
@@ -743,7 +738,6 @@
       "skos:prefLabel": "Override Binding - Base",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "dependsOn": null,
       "isProfileOf": null,
       "isDescribedBy": null,
@@ -759,7 +753,7 @@
       "dateTimeAddition": "2024-10-03T11:31:00+02:00",
       "itemClass": "schema",
       "version": "0.1",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-09-18",
       "shaclShapes": [
         {
           "prof:hasArtifact": [
@@ -827,7 +821,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.semantic-uplift.pre-and-post-uplift",
@@ -840,7 +834,6 @@
       "skos:prefLabel": "Pre and Post Semantic Uplift example",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "dependsOn": null,
       "isProfileOf": null,
       "isDescribedBy": null,
@@ -857,7 +850,7 @@
       "dateTimeAddition": "2024-10-03T11:31:00+02:00",
       "itemClass": "schema",
       "version": "0.1",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-09-18",
       "group": "Validation & Transforms",
       "shaclShapes": null,
       "ldContext": {
@@ -1326,7 +1319,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.transforms.transforms-example",
@@ -1339,7 +1332,6 @@
       "skos:prefLabel": "Transforms example",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "dependsOn": null,
       "isProfileOf": null,
       "isDescribedBy": null,
@@ -1355,7 +1347,7 @@
       "dateTimeAddition": "2026-05-19T00:00:00+00:00",
       "itemClass": "schema",
       "version": "0.1",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-05-19",
       "shaclShapes": null,
       "schema": [
         {
@@ -1560,7 +1552,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.transforms.transforms-reuse",
@@ -1574,7 +1566,6 @@
       "ldContext": null,
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "dependsOn": null,
       "isProfileOf": null,
       "isDescribedBy": null,
@@ -1591,7 +1582,7 @@
       "dateTimeAddition": "2024-10-03T11:31:00+02:00",
       "itemClass": "schema",
       "version": "0.1",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-09-18",
       "resources": [
         {
           "role": "validation",
@@ -1620,7 +1611,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.validators.validator-plugins",
@@ -1635,7 +1626,6 @@
       "schema": null,
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "dependsOn": null,
       "isProfileOf": null,
       "isDescribedBy": null,
@@ -1652,7 +1642,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2025-12-22",
       "maturity": "development",
       "tags": [
         "examples",
@@ -1703,7 +1693,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.ogcapi.processes.schemas.buffer-geometry.inputSchema",
@@ -1716,7 +1706,6 @@
       "skos:prefLabel": "Buffer geometry process input schema",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -1733,7 +1722,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-register",
       "version": "0.1",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-11-04",
       "link": "https://github.com/opengeospatial/bblock-template",
       "sources": [
         {
@@ -1795,7 +1784,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.linkeddata.forestStandProperties",
@@ -1808,7 +1797,6 @@
       "skos:prefLabel": "Forest Stand Properties",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "skos:topConceptOf": {
         "@id": "https://ogcincubator.github.io/bblocks-examples/"
@@ -1824,7 +1812,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-09-23",
       "isProfileOf": [
         "bblocks://ogc.bbr.examples.semantic-uplift.override-binding.base"
       ],
@@ -1891,7 +1879,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.semantic-uplift.override-binding.child",
@@ -1904,7 +1892,6 @@
       "skos:prefLabel": "Override Binding - Child (Profile)",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isDescribedBy": null,
       "skos:topConceptOf": {
         "@id": "https://ogcincubator.github.io/bblocks-examples/"
@@ -1920,7 +1907,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-09-18",
       "sources": [
         {
           "title": "OGC API - Features, Part 1, 7.16.2: Feature Response",
@@ -1997,7 +1984,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.feature.externalSchema",
@@ -2010,7 +1997,6 @@
       "skos:prefLabel": "External Schema (Smart Data Models)",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -2026,7 +2012,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-09-23",
       "sources": [
         {
           "title": "OGC API - Features, Part 1, 7.16.2: Feature Response",
@@ -2096,7 +2082,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.feature.geojsonFeature",
@@ -2109,7 +2095,6 @@
       "skos:prefLabel": "Custom GeoJSON Feature",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -2126,7 +2111,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-11-03",
       "maturity": "development",
       "scope": "unstable",
       "tags": [
@@ -2200,7 +2185,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.feature.geosparqlFeature",
@@ -2213,7 +2198,6 @@
       "skos:prefLabel": "GeoJSON transformed to GeoSPARQL geometry",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -2229,7 +2213,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-11-04",
       "sources": [
         {
           "title": "OGC API - Features, Part 1, 7.16.2: Feature Response",
@@ -2313,7 +2297,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.linkeddata.forestStandFeature",
@@ -2326,7 +2310,6 @@
       "skos:prefLabel": "Semantic Feature",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "skos:topConceptOf": {
         "@id": "https://ogcincubator.github.io/bblocks-examples/"
@@ -2341,7 +2324,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-09-18",
       "maturity": "development",
       "scope": "unstable",
       "tags": [
@@ -2403,7 +2386,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.feature.geojsonFeatureFGLenient",
@@ -2416,7 +2399,6 @@
       "skos:prefLabel": "Custom JSON-FG (lenient) Feature",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -2433,7 +2415,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-09-18",
       "sources": [
         {
           "title": "OGC API - Features, Part 1, 7.16.2: Feature Response",
@@ -2510,7 +2492,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.feature.overrideContext",
@@ -2523,7 +2505,6 @@
       "skos:prefLabel": "Test Context Override",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -2540,7 +2521,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-11-03",
       "sources": [],
       "maturity": "development",
       "scope": "unstable",
@@ -2624,7 +2605,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.observation.vectorObservation",
@@ -2636,7 +2617,6 @@
       ],
       "skos:prefLabel": "Observation Result (Vector based on GeoPose)",
       "openAPIDocument": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -2652,7 +2632,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2025-12-22",
       "maturity": "development",
       "tags": [
         "examples",
@@ -2703,7 +2683,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.ogcapi.processes.schemas.buffer-geometry.inputDescription",
@@ -2716,7 +2696,6 @@
       "skos:prefLabel": "Buffer geometry process input description",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -2732,7 +2711,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2025-12-22",
       "maturity": "development",
       "tags": [
         "examples",
@@ -2783,7 +2762,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.ogcapi.processes.schemas.buffer-geometry.outputDescription",
@@ -2796,7 +2775,6 @@
       "skos:prefLabel": "Buffer geometry process output description",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -2812,7 +2790,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-11-04",
       "sources": [
         {
           "title": "OGC API - Features, Part 1, 7.16.2: Feature Response",
@@ -2974,7 +2952,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.linkeddata.forestStandCollection",
@@ -2987,7 +2965,6 @@
       "skos:prefLabel": "Forest Stand Feature Collection",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "skos:topConceptOf": {
         "@id": "https://ogcincubator.github.io/bblocks-examples/"
@@ -3002,7 +2979,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2025-12-22",
       "maturity": "development",
       "tags": [
         "examples",
@@ -3052,7 +3029,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.ogcapi.processes.schemas.inputDescriptions",
@@ -3065,7 +3042,6 @@
       "skos:prefLabel": "Example OGC API Processes instance input descriptions",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -3081,7 +3057,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2025-12-22",
       "maturity": "development",
       "tags": [
         "examples",
@@ -3133,7 +3109,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.ogcapi.processes.schemas.buffer-geometry.processDescription",
@@ -3146,7 +3122,6 @@
       "skos:prefLabel": "Buffer geometry process description",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -3162,7 +3137,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2025-12-22",
       "maturity": "development",
       "tags": [
         "examples",
@@ -3212,7 +3187,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.ogcapi.processes.schemas.outputDescriptions",
@@ -3225,7 +3200,6 @@
       "skos:prefLabel": "Example OGC API Processes instance output descriptions",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -3241,7 +3215,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-11-03",
       "sources": [
         {
           "title": "Semantic Sensor Network Ontology",
@@ -3352,7 +3326,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.observation.vectorObservationFeature",
@@ -3365,7 +3339,6 @@
       "skos:prefLabel": "Custom Result for Observation Feature",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -3381,7 +3354,7 @@
       "itemClass": "schema",
       "register": "isc",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-09-18",
       "sources": [],
       "maturity": "development",
       "scope": "unstable",
@@ -3396,8 +3369,8 @@
       "shaclShapes": [
         {
           "prof:hasArtifact": [
-            "https://ogcincubator.github.io/topo-feature/_sources/features/topo-feature/tests/geometry-coordinates.shacl",
-            "https://ogcincubator.github.io/topo-feature/_sources/features/topo-feature-collection/tests/topo-refs-exist.shacl"
+            "https://ogcincubator.github.io/topo-feature/_sources/features/topo-feature-collection/tests/topo-refs-exist.shacl",
+            "https://ogcincubator.github.io/topo-feature/_sources/features/topo-feature/tests/geometry-coordinates.shacl"
           ],
           "rdfs:seeAlso": "bblocks://ogc.geo.topo.features.topo-feature-collection",
           "prof:hasRole": "role:validation",
@@ -3424,8 +3397,8 @@
         },
         {
           "prof:hasArtifact": [
-            "https://ogcincubator.github.io/topo-feature/_sources/features/topo-feature/tests/geometry-coordinates.shacl",
-            "https://ogcincubator.github.io/topo-feature/_sources/features/topo-feature-collection/tests/topo-refs-exist.shacl"
+            "https://ogcincubator.github.io/topo-feature/_sources/features/topo-feature-collection/tests/topo-refs-exist.shacl",
+            "https://ogcincubator.github.io/topo-feature/_sources/features/topo-feature/tests/geometry-coordinates.shacl"
           ],
           "rdfs:seeAlso": "bblocks://ogc.geo.topo.features.topo-feature",
           "prof:hasRole": "role:validation",
@@ -3517,7 +3490,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.rules.topo-edges",
@@ -3530,7 +3503,6 @@
       "skos:prefLabel": "Topo rules examples",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -3546,7 +3518,7 @@
       "itemClass": "api",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-09",
+      "dateOfLastChange": "2026-09-14",
       "maturity": "development",
       "tags": [
         "examples",
@@ -3604,7 +3576,7 @@
         }
       },
       "x-sampleBuildPlugin": {
-        "processedAt": "2026-11-09T11:39:52.043250+00:00",
+        "processedAt": "2026-11-30T11:13:30.510169+00:00",
         "note": "stamped by bbplugin-sample-build.SampleBuildHooks.after_register"
       },
       "@id": "bblocks://ogc.bbr.examples.ogcapi.processes.custom-api",
@@ -3618,7 +3590,6 @@
       "ldContext": null,
       "schema": null,
       "ontology": null,
-      "rdfData": [],
       "isDescribedBy": null,
       "skos:topConceptOf": {
         "@id": "https://ogcincubator.github.io/bblocks-examples/"

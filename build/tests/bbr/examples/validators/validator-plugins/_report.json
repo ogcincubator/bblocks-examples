@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.bbr.examples.validators.validator-plugins - Validator plugins example",
   "bblockName": "Validator plugins example",
   "bblockId": "ogc.bbr.examples.validators.validator-plugins",
-  "generated": "2026-11-09T11:36:40.524391+00:00",
+  "generated": "2026-11-30T11:12:52.212296+00:00",
   "result": true,
   "items": [
     {
@@ -34,6 +34,7 @@
             {
               "plugin": "bbplugin_sample_validators.ZipValidator",
               "isError": true,
+              "severity": "error",
               "message": "Invalid ZIP file: File is not a zip file"
             }
           ]
@@ -69,6 +70,7 @@
             {
               "plugin": "bbplugin_sample_validators.WktValidator",
               "isError": true,
+              "severity": "error",
               "message": "Geometry is topologically invalid: Self-intersection[5 5]"
             }
           ]
@@ -107,6 +109,7 @@
               "column": 0,
               "plugin": "bbplugin_sample_validators.XsdValidator",
               "isError": true,
+              "severity": "error",
               "message": "Element 'unexpectedElement': This element is not expected. Expected is ( srs ). (line 4)"
             }
           ]
@@ -133,6 +136,7 @@
             {
               "plugin": "bbplugin_sample_validators.ZipValidator",
               "isError": false,
+              "severity": "info",
               "message": "ZIP archive is valid (example_1_1.application.zip)"
             }
           ]
@@ -159,6 +163,7 @@
             {
               "plugin": "bbplugin_sample_validators.WktValidator",
               "isError": false,
+              "severity": "info",
               "message": "WKT geometry is valid (type: Polygon)"
             }
           ]
@@ -186,6 +191,7 @@
               "subsection": "schema.xsd",
               "plugin": "bbplugin_sample_validators.XsdValidator",
               "isError": false,
+              "severity": "info",
               "message": "Document is valid against 'schema.xsd'"
             }
           ]
