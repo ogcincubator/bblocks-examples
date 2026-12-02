@@ -64,6 +64,18 @@ A sample building block to showcase transforms
 
 Demonstrates calling a component bblock's Python transform from a composite bblock using get_transformer.
 
+### `ogc.bbr.examples.transforms.visitor-pattern.component` — Visitor pattern - Component
+
+**Type:** schema
+
+A sensor reading with its own Markdown transform. The transform works on standalone readings and also as the payload transform of the 'Visitor pattern - Wrapper' envelope.
+
+### `ogc.bbr.examples.transforms.visitor-pattern.wrapper` — Visitor pattern - Wrapper
+
+**Type:** schema
+
+A generic message envelope whose payload is left open, with a Markdown transform that renders the envelope and delegates the payload to a transform chosen by the caller (a visitor-like pattern built on get_transformer).
+
 ### `ogc.bbr.examples.validators.validator-plugins` — Validator plugins example
 
 **Type:** schema
@@ -87,6 +99,12 @@ Example schema defining the properties of a forest stand, including forest type 
 **Type:** schema
 
 A profile of 'Override Binding - Base' that narrows its inherited 'note' and 'label' bindings by redeclaring them in its own context.jsonld.
+
+### `ogc.bbr.examples.transforms.visitor-pattern.profile` — Visitor pattern - Profile
+
+**Type:** schema
+
+A profile of 'Visitor pattern - Wrapper' whose payload is a 'Visitor pattern - Component' sensor reading. Its Markdown transform reuses the wrapper's transform and passes the component's transform as the payload transform.
 
 ### `ogc.bbr.examples.feature.externalSchema` — External Schema (Smart Data Models)
 

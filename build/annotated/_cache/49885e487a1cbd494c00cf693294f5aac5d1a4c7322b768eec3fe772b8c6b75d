@@ -2,12 +2,12 @@
   "metaRegistry": "https://w3id.org/ogc/bblocks/meta-register.json",
   "name": "GeoPose",
   "abstract": "[GeoPose](https://www.geopose.org/) Building Blocks\n",
-  "modified": "2026-11-09T11:24:56.705912",
+  "modified": "2026-11-30T11:28:21.481606",
   "tooling": {
     "bblocks-postprocess": {
-      "commitId": "\"fe84508ca45c287cb2c58b84725ef6cc398b9e4c",
-      "shortCommitId": "\"fe8450",
-      "date": "2026-11-06T11:55:06+00:00\""
+      "commitId": "\"9d45fe231ef0796be68084520c3aeac01c156375",
+      "shortCommitId": "\"9d45fe",
+      "date": "2026-11-30T11:09:24+00:00\""
     }
   },
   "gitRepository": "https://github.com/opengeospatial/bblocks-geopose",
@@ -53,13 +53,13 @@
       "sourceFiles": "https://opengeospatial.github.io/bblocks-geopose/_sources/advanced/",
       "validationPassed": true,
       "documentation": {
-        "json-full": {
-          "mediatype": "application/json",
-          "url": "https://opengeospatial.github.io/bblocks-geopose/build/generateddocs/json-full/geo/geopose/advanced/index.json"
-        },
         "markdown": {
           "mediatype": "text/markdown",
           "url": "https://opengeospatial.github.io/bblocks-geopose/build/generateddocs/markdown/geo/geopose/advanced/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://opengeospatial.github.io/bblocks-geopose/build/generateddocs/json-full/geo/geopose/advanced/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -100,13 +100,13 @@
       "sourceFiles": "https://opengeospatial.github.io/bblocks-geopose/_sources/basic/quaternion/",
       "validationPassed": true,
       "documentation": {
-        "json-full": {
-          "mediatype": "application/json",
-          "url": "https://opengeospatial.github.io/bblocks-geopose/build/generateddocs/json-full/geo/geopose/basic/quaternion/index.json"
-        },
         "markdown": {
           "mediatype": "text/markdown",
           "url": "https://opengeospatial.github.io/bblocks-geopose/build/generateddocs/markdown/geo/geopose/basic/quaternion/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://opengeospatial.github.io/bblocks-geopose/build/generateddocs/json-full/geo/geopose/basic/quaternion/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -148,13 +148,13 @@
       "validationPassed": true,
       "testOutputs": "https://github.com/opengeospatial/bblocks-geopose/blob/master/build/tests/geo/geopose/basic/ypr/",
       "documentation": {
-        "json-full": {
-          "mediatype": "application/json",
-          "url": "https://opengeospatial.github.io/bblocks-geopose/build/generateddocs/json-full/geo/geopose/basic/ypr/index.json"
-        },
         "markdown": {
           "mediatype": "text/markdown",
           "url": "https://opengeospatial.github.io/bblocks-geopose/build/generateddocs/markdown/geo/geopose/basic/ypr/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://opengeospatial.github.io/bblocks-geopose/build/generateddocs/json-full/geo/geopose/basic/ypr/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",

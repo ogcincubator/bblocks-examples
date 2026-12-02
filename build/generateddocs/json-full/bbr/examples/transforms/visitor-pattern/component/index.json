@@ -1,0 +1,79 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.examples.transforms.visitor-pattern.component",
+  "name": "Visitor pattern - Component",
+  "abstract": "A sensor reading with its own Markdown transform. The transform works on standalone readings and also as the payload transform of the 'Visitor pattern - Wrapper' envelope.",
+  "status": "under-development",
+  "dateTimeAddition": "2026-12-02T00:00:00Z",
+  "itemClass": "schema",
+  "version": "0.1",
+  "dateOfLastChange": "2026-12-02",
+  "maturity": "development",
+  "scope": "unstable",
+  "tags": [
+    "transforms",
+    "examples"
+  ],
+  "group": "Validation & Transforms",
+  "shaclShapes": {},
+  "schema": {
+    "application/yaml": "https://ogcincubator.github.io/bblocks-examples/build/annotated/bbr/examples/transforms/visitor-pattern/component/schema.yaml",
+    "application/json": "https://ogcincubator.github.io/bblocks-examples/build/annotated/bbr/examples/transforms/visitor-pattern/component/schema.json"
+  },
+  "sourceSchema": "https://ogcincubator.github.io/bblocks-examples/_sources/transforms/visitor-pattern/component/schema.yaml",
+  "resolvedSchemaProperties": "https://ogcincubator.github.io/bblocks-examples/build/annotated/bbr/examples/transforms/visitor-pattern/component/resolvedProperties.json",
+  "sourceFiles": "https://ogcincubator.github.io/bblocks-examples/_sources/transforms/visitor-pattern/component/",
+  "validationPassed": true,
+  "testOutputs": "https://github.com/ogcincubator/bblocks-examples/blob/master/build/tests/bbr/examples/transforms/visitor-pattern/component/",
+  "transforms": [
+    {
+      "id": "to-markdown",
+      "description": "Renders a sensor reading as a Markdown table. Follows the payload transform contract of 'Visitor pattern - Wrapper': reads a JSON reading and honors the optional \"heading_level\" metadata entry, so it can be used both standalone and as the wrapper's payload transform. Written in Node to show that the payload transform does not need to share the wrapper's language.\n",
+      "type": "node",
+      "inputs": {
+        "mediaTypes": [
+          {
+            "mimeType": "application/json",
+            "label": "JSON",
+            "defaultExtension": "json"
+          }
+        ]
+      },
+      "outputs": {
+        "mediaTypes": [
+          {
+            "mimeType": "text/markdown",
+            "defaultExtension": "md"
+          }
+        ]
+      },
+      "code": "const reading = JSON.parse(inputData);\nconst level = Number((transformMetadata.metadata || {}).heading_level) || 1;\nconst rows = [['Station', reading.station], ['Temperature', reading.temperature + ' \u00b0C']];\nif (reading.humidity !== undefined) {\n  rows.push(['Relative humidity', reading.humidity + ' %']);\n}\noutputData = [\n  '#'.repeat(level) + ' Sensor reading',\n  '',\n  '| Property | Value |',\n  '| --- | --- |',\n  ...rows.map(([k, v]) => '| ' + k + ' | ' + v + ' |'),\n  '',\n].join('\\n');\n"
+    }
+  ],
+  "description": "A sensor reading with a `to-markdown` transform that renders it as a Markdown table.\n\nThis building block is the **component** in the visitor pattern example described in\n[Visitor pattern - Wrapper](bblocks://ogc.bbr.examples.transforms.visitor-pattern.wrapper).\n\nIts `to-markdown` transform follows the wrapper's payload transform contract: it takes a reading\nas JSON and honors the optional `heading_level` metadata entry. That lets the same transform\nwork on standalone readings (this building block's examples) and as the wrapper's payload\ntransform, as [Visitor pattern - Profile](bblocks://ogc.bbr.examples.transforms.visitor-pattern.profile)\nuses it.\n\nThe transform is written in Node, while the wrapper's is Python: since the wrapper calls the\npayload transform by reference, the two don't need to share a language.\n\nThis building block doesn't depend on the wrapper and knows nothing about it, other than\nfollowing its contract.\n",
+  "examples": [
+    {
+      "title": "Standalone sensor reading",
+      "content": "A reading on its own. The `to-markdown` transform renders it with a top-level heading,\nsince no `heading_level` is passed.\n",
+      "snippets": [
+        {
+          "language": "json",
+          "url": "https://ogcincubator.github.io/bblocks-examples/build/tests/bbr/examples/transforms/visitor-pattern/component/example_1_1.json",
+          "transformResults": {
+            "to-markdown": {
+              "success": true,
+              "sizeBytes": 130,
+              "url": "https://ogcincubator.github.io/bblocks-examples/build/tests/bbr/examples/transforms/visitor-pattern/component/transforms/example_1_1.to-markdown.md"
+            }
+          },
+          "sizeBytes": 67,
+          "code": "{\n  \"station\": \"ST-042\",\n  \"temperature\": 18.5,\n  \"humidity\": 62\n}\n"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ndescription: A single sensor reading.\ntype: object\nrequired:\n- station\n- temperature\nproperties:\n  station:\n    type: string\n  temperature:\n    description: Air temperature, in degrees Celsius.\n    type: number\n  humidity:\n    description: Relative humidity, in percent.\n    type: number\n    minimum: 0\n    maximum: 100\nx-bblocks-metadata:\n  itemIdentifier: ogc.bbr.examples.transforms.visitor-pattern.component\n  register: https://ogcincubator.github.io/bblocks-examples/build/register.json\n  version: '0.1'\n  dateOfLastChange: '2026-12-02'\n",
+  "gitRepository": "https://github.com/ogcincubator/bblocks-examples",
+  "gitPath": "_sources/transforms/visitor-pattern/component"
+}

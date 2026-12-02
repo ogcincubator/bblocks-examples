@@ -1,5 +1,5 @@
 Validation report for ogc.bbr.examples.linkeddata.forestStandCollection - Forest Stand Feature Collection
-Generated 2026-11-30T11:12:56.054590+00:00
+Generated 2026-12-02T17:27:40.800340+00:00
 === General ===
 Test was expected to fail and it did.
 === End General ===
@@ -81,28 +81,28 @@ Validation result for _sources/linkeddata/forestStandFeature/shapes.shacl: 1 vio
 ** Validation error **
 Violation (sh:MinCountConstraintComponent):
   Source shape: <https://example.com/focal/feature-lesniTyp>/sh:property "lesniTyp" (path focal-prop:lesniTyp)
-  Focus node: _:N658168f43eeb4b8eb143d0fbfb94d2d9
+  Focus node: _:N5d41ffaf03a74a1eb90f04e5bf4e5dd3
   Result path: focal-prop:lesniTyp
   Message: Every geojson:Feature must have at least one focal-prop:lesniTyp whose value is an IRI resource.
 Focus nodes for _sources/linkeddata/forestStandFeature/shapes.shacl:
- - Shape <https://example.com/focal/feature-lesniTyp>: _:N670a84654f724e6295f8d65455653a6c,_:Ndee55d9251b8419a8bc67b2e7cd3f13d,_:Nfc9b244271e545a1ba8e0fb61fd0a731,_:N658168f43eeb4b8eb143d0fbfb94d2d9,_:N68f6b2ef185d409d98011abba3c12ac9,_:N870428f7b8e64c6c8a282aa237a0747b,_:N2a7d754781d44dcfa22a7b8c26935004,_:N4745134447e34ed8ab31826efcf6ea77,_:N1423f0df6b434565b3d5bb42c749cab6,_:Nd8b7235c12494deb99b11dadff2bf203,_:Nacf8007396614deb93af92a8905e596c,_:Ndb4e765f35de40b2b4a3318460dd8ae5,_:N792f9cf985d64b2fabb6ba517d67aa41
+ - Shape <https://example.com/focal/feature-lesniTyp>: _:N6f56fce81d224594b5315bf060616a25,_:Na0652ffbed6c4c1c945562a37411e7d3,_:N73612beeaca54d04a9aeaef4a5fcf240,_:Na2212042d2a8492aa5bf1cda20da1aa9,_:N0afb0a9e5b12424cb21fc4536605ea13,_:N7c2d1184757f4a19abf379382192b41b,_:N0b1fcd9af3034629a5bd91f19c3c2e9c,_:Na5437f6112b743c68a3c502148962ebd,_:Nb8a066cfc4b74a23b1fe1fc8edb905d6,_:N7242b0c4da0645068648e9c63ef2184c,_:N5d41ffaf03a74a1eb90f04e5bf4e5dd3,_:Nf215fb7e0ee944a3ae5f71096ff78bac,_:N182aa4824e26476484b78f3384f3a632
 
 Validation result for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl: no results
 Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:
- - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
- - Shape geojson:LinkShape: *none*
+ - Shape geojson:FeatureShape: _:N6f56fce81d224594b5315bf060616a25,_:Na0652ffbed6c4c1c945562a37411e7d3,_:N73612beeaca54d04a9aeaef4a5fcf240,_:Na2212042d2a8492aa5bf1cda20da1aa9,_:N0afb0a9e5b12424cb21fc4536605ea13,_:N7c2d1184757f4a19abf379382192b41b,_:N0b1fcd9af3034629a5bd91f19c3c2e9c,_:Na5437f6112b743c68a3c502148962ebd,_:Nb8a066cfc4b74a23b1fe1fc8edb905d6,_:N7242b0c4da0645068648e9c63ef2184c,_:N5d41ffaf03a74a1eb90f04e5bf4e5dd3,_:Nf215fb7e0ee944a3ae5f71096ff78bac,_:N182aa4824e26476484b78f3384f3a632
  - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
- - Shape geojson:FeatureShape: _:N670a84654f724e6295f8d65455653a6c,_:Ndee55d9251b8419a8bc67b2e7cd3f13d,_:Nfc9b244271e545a1ba8e0fb61fd0a731,_:N658168f43eeb4b8eb143d0fbfb94d2d9,_:N68f6b2ef185d409d98011abba3c12ac9,_:N870428f7b8e64c6c8a282aa237a0747b,_:N2a7d754781d44dcfa22a7b8c26935004,_:N4745134447e34ed8ab31826efcf6ea77,_:N1423f0df6b434565b3d5bb42c749cab6,_:Nd8b7235c12494deb99b11dadff2bf203,_:Nacf8007396614deb93af92a8905e596c,_:Ndb4e765f35de40b2b4a3318460dd8ae5,_:N792f9cf985d64b2fabb6ba517d67aa41
+ - Shape geojson:LinkShape: *none*
+ - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
  - Shape geojson:GeometryShape: *none*
 
 Validation result for https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl: no results
 Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl:
+ - Shape geojson:FeatureShape: *none*
  - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
  - Shape geojson:LinkShape: *none*
- - Shape geojson:FeatureCollectionShape: _:N93aea6c2fd814879be113e2bb7d2b5cf
- - Shape geojson:FeatureShape: *none*
- - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
  - Shape geojson:GeometryShape: *none*
+ - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
+ - Shape geojson:FeatureCollectionShape: _:N353c5367fcb9443487239d75b698d1e8
 
 === End SHACL ===
 
