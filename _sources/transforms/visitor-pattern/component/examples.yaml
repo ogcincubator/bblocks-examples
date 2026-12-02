@@ -1,0 +1,13 @@
+examples:
+  - title: Standalone sensor reading
+    content: |
+      A reading on its own. The `to-markdown` transform renders it with a top-level heading,
+      since no `heading_level` is passed.
+    snippets:
+      - language: json
+        code: |
+          {
+            "station": "ST-042",
+            "temperature": 18.5,
+            "humidity": 62
+          }

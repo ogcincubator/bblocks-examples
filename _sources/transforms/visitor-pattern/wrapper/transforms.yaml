@@ -1,0 +1,48 @@
+transforms:
+  - id: to-markdown
+    description: >
+      Renders the envelope as Markdown and delegates the payload to the transform named in the
+      "payload_transform" metadata entry (a [bblockId, transformId] pair). Without one, the
+      payload is rendered as a JSON code block. See this building block's description for the
+      full contract.
+    type: python
+    inputs:
+      mediaTypes:
+        - application/json
+    outputs:
+      mediaTypes:
+        - mimeType: text/markdown
+          defaultExtension: md
+    code: |
+      import json
+
+      doc = json.loads(input_data)
+      meta = transform_metadata.metadata
+      level = int(meta.get('heading_level') or 1)
+      h = '#' * level
+
+      parts = [
+          f"{h} Message {doc.get('messageId', '(no id)')}",
+          '',
+          f"- **Sent at:** {doc.get('sentAt', '-')}",
+          f"- **Sender:** {doc.get('sender', '-')}",
+          '',
+      ]
+
+      payload_json = json.dumps(doc.get('payload'), indent=2)
+      payload_transform = meta.get('payload_transform')
+      if payload_transform:
+          # The visitor: a transform chosen by the caller, looked up by reference.
+          bblock_id, transform_id = payload_transform
+          render_payload = get_transformer(bblock_id, transform_id)
+          payload_md = render_payload(
+              payload_json,
+              source_mime_type='application/json',
+              extra_metadata={'heading_level': level + 1},
+          )
+      else:
+          # Default when no payload transform is given (e.g., on this block's own examples).
+          payload_md = f"{h}# Payload\n\n```json\n{payload_json}\n```"
+
+      parts.append(payload_md.strip())
+      output_data = '\n'.join(parts) + '\n'

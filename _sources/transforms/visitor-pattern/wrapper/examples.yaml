@@ -1,0 +1,17 @@
+examples:
+  - title: Envelope with an arbitrary payload
+    content: |
+      The wrapper on its own does not know what its payload is. When its `to-markdown` transform
+      runs without a payload transform (as it does here), it falls back to rendering the payload
+      as a JSON code block.
+    snippets:
+      - language: json
+        code: |
+          {
+            "messageId": "msg-0001",
+            "sentAt": "2026-12-02T10:15:00Z",
+            "sender": "gateway-01",
+            "payload": {
+              "note": "anything goes here"
+            }
+          }

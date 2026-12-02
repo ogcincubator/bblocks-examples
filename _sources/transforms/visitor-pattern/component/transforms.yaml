@@ -1,0 +1,31 @@
+transforms:
+  - id: to-markdown
+    description: >
+      Renders a sensor reading as a Markdown table. Follows the payload transform contract of
+      'Visitor pattern - Wrapper': reads a JSON reading and honors the optional "heading_level"
+      metadata entry, so it can be used both standalone and as the wrapper's payload transform.
+      Written in Node to show that the payload transform does not need to share the wrapper's
+      language.
+    type: node
+    inputs:
+      mediaTypes:
+        - application/json
+    outputs:
+      mediaTypes:
+        - mimeType: text/markdown
+          defaultExtension: md
+    code: |
+      const reading = JSON.parse(inputData);
+      const level = Number((transformMetadata.metadata || {}).heading_level) || 1;
+      const rows = [['Station', reading.station], ['Temperature', reading.temperature + ' °C']];
+      if (reading.humidity !== undefined) {
+        rows.push(['Relative humidity', reading.humidity + ' %']);
+      }
+      outputData = [
+        '#'.repeat(level) + ' Sensor reading',
+        '',
+        '| Property | Value |',
+        '| --- | --- |',
+        ...rows.map(([k, v]) => '| ' + k + ' | ' + v + ' |'),
+        '',
+      ].join('\n');

@@ -1,0 +1,19 @@
+examples:
+  - title: Envelope carrying a sensor reading
+    content: |
+      The `to-markdown` transform output combines both building blocks: the envelope section
+      comes from the wrapper's transform, and the sensor reading table (one heading level
+      down) from the component's transform.
+    snippets:
+      - language: json
+        code: |
+          {
+            "messageId": "msg-0002",
+            "sentAt": "2026-12-02T10:20:00Z",
+            "sender": "gateway-01",
+            "payload": {
+              "station": "ST-042",
+              "temperature": 18.5,
+              "humidity": 62
+            }
+          }

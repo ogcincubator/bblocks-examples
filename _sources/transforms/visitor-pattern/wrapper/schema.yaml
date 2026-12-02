@@ -1,0 +1,19 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+description: >
+  A generic message envelope. The envelope fields are fixed; "payload" is a generic
+  entry that profiles of this building block fill in with a concrete schema.
+type: object
+required:
+  - messageId
+  - sentAt
+  - payload
+properties:
+  messageId:
+    type: string
+  sentAt:
+    type: string
+    format: date-time
+  sender:
+    type: string
+  payload:
+    description: Generic entry. Any JSON value is accepted here; profiles constrain it.

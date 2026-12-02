@@ -1,0 +1,25 @@
+transforms:
+  - id: to-markdown
+    description: >
+      Renders the envelope and its sensor reading as Markdown by calling the wrapper's
+      to-markdown transform with the component's to-markdown transform as its payload transform.
+    type: python
+    inputs:
+      mediaTypes:
+        - application/json
+    outputs:
+      mediaTypes:
+        - mimeType: text/markdown
+          defaultExtension: md
+    code: |
+      render_envelope = get_transformer(
+          'ogc.bbr.examples.transforms.visitor-pattern.wrapper', 'to-markdown')
+      output_data = render_envelope(
+          input_data,
+          source_mime_type='application/json',
+          extra_metadata={
+              'payload_transform': [
+                  'ogc.bbr.examples.transforms.visitor-pattern.component', 'to-markdown',
+              ],
+          },
+      )
