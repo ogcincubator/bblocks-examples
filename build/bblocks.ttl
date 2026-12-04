@@ -590,15 +590,15 @@
     dct:format "text/turtle" ;
     prov:wasAttributedTo _:cb17caf309480aef05445dd7a46743acf217e15b3127bcd675b9d6d47f4e1a1c58c ;
     prov:wasGeneratedBy [ a prov:Activity ;
-            prov:endedAtTime "2026-12-04T10:39:27.579381"^^xsd:dateTime ;
-            prov:startedAtTime "2026-12-04T10:39:27.291213"^^xsd:dateTime ;
+            prov:endedAtTime "2026-12-04T13:46:05.202249"^^xsd:dateTime ;
+            prov:startedAtTime "2026-12-04T13:46:04.931536"^^xsd:dateTime ;
             prov:used [ a prov:Entity ;
-                    dct:format "application/yaml" ;
-                    rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ],
-                [ a prov:Entity ;
                     dct:format "application/json" ;
-                    dct:hasVersion "git:2501204c9ab3aafa582fce8edc6ff2f0413c2ff9" ;
-                    rdfs:seeAlso <https://ogcincubator.github.io/bblocks-examples/build/register.json> ] ;
+                    dct:hasVersion "git:4e3cac7df4509ece7a18c1262782c35da982ba36" ;
+                    rdfs:seeAlso <https://ogcincubator.github.io/bblocks-examples/build/register.json> ],
+                [ a prov:Entity ;
+                    dct:format "application/yaml" ;
+                    rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ] ;
             prov:wasAssociatedWith _:cb17caf309480aef05445dd7a46743acf217e15b3127bcd675b9d6d47f4e1a1c58c ] .
 
 <bblocks://ogc.bbr.examples.feature.externalSchema> a skos:Concept,
@@ -1412,7 +1412,7 @@ More complex examples will include transformation testing - testing a format can
 
 The `imports` list also shows both ways to reference another register: a plain `register.json` URL, and the `@org/register` alias form resolved against the [OGC Blocks meta-registry](https://w3id.org/ogc/bblocks/meta-register.json).
 """^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
-    dct:modified "2026-12-04T10:38:49.382561"^^xsd:dateTime ;
+    dct:modified "2026-12-04T13:45:33.147586"^^xsd:dateTime ;
     void:sparqlEndpoint <https://defs-dev.opengis.net/fuseki/query> ;
     owl:imports <https://ogcincubator.github.io/bblocks-ogcapi-processes/build/register.json>,
         <https://ogcincubator.github.io/topo-feature/build/register.json>,

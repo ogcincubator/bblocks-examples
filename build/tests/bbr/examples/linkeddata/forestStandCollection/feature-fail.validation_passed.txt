@@ -80,15 +80,15 @@ Validation result for _sources/linkeddata/forestStandFeature/shapes.shacl: 1 vio
 ** Validation error **
 Violation (sh:MinCountConstraintComponent):
   Source shape: <https://example.com/focal/feature-lesniTyp>/sh:property "lesniTyp" (path focal-prop:lesniTyp)
-  Focus node: _:Nf4e3055e181b49719e379280f96f4523
+  Focus node: _:N0640db1d5f044a9292041f328867a640
   Result path: focal-prop:lesniTyp
   Message: Every geojson:Feature must have at least one focal-prop:lesniTyp whose value is an IRI resource.
 Focus nodes for _sources/linkeddata/forestStandFeature/shapes.shacl:
- - Shape <https://example.com/focal/feature-lesniTyp>: _:N0c2e7d85567446878378f718458039ab,_:N0f9efc6542a247a8b877b37fc02ec478,_:N1d34d5f3fd0f41069ad4a8a65009034d,_:N30992b80fef84836b4bb36d2110009b7,_:N6b29df0530144e0b8a9e94989860cf81,_:N8924bb8245ad4dc2baa2b7774a3839a9,_:N9cc3d72c689040c89bb558d88cc4369d,_:Na60afb475b024aa3b5b7802f616c7eeb,_:Nac477d22427045118d3414f6a2eb1f9f,_:Nbed17acfcbc34d9f95bdc2aaa631ae74,_:Neb44f6fa0c58401fa3d7f67e013f1730,_:Nf359d0afbb214c6b9cf3c4f07f1b8e6d,_:Nf4e3055e181b49719e379280f96f4523
+ - Shape <https://example.com/focal/feature-lesniTyp>: _:N0640db1d5f044a9292041f328867a640,_:N2abe92fcea994be5be1de52ec6444217,_:N2ee1b7e02de14167a4d0634302e2a7c8,_:N3af5fed443f049f8a2af62a0bd35f882,_:N7136e675e5be451b9bec0e328bfedc1f,_:N8d6524b91ec9495c862621187c20147c,_:Nac26f95b82f24ef99d39e2654e017d2a,_:Nb185282c35ee42fd8e6fd0ebf943e4c2,_:Nb60b9d2f6add4f009a2763283d22624e,_:Nb6da4f216e3346bb9b0afef8faab1837,_:Nb97bcac67e6b41c0afbadb0d9031c1ca,_:Nc580fc9621fb42f6adb01324bec5bf8d,_:Nea02cd27a2b341e88f1ff6dd7e79bad7
 
 Validation result for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl: no results
 Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:
- - Shape geojson:FeatureShape: _:N0c2e7d85567446878378f718458039ab,_:N0f9efc6542a247a8b877b37fc02ec478,_:N1d34d5f3fd0f41069ad4a8a65009034d,_:N30992b80fef84836b4bb36d2110009b7,_:N6b29df0530144e0b8a9e94989860cf81,_:N8924bb8245ad4dc2baa2b7774a3839a9,_:N9cc3d72c689040c89bb558d88cc4369d,_:Na60afb475b024aa3b5b7802f616c7eeb,_:Nac477d22427045118d3414f6a2eb1f9f,_:Nbed17acfcbc34d9f95bdc2aaa631ae74,_:Neb44f6fa0c58401fa3d7f67e013f1730,_:Nf359d0afbb214c6b9cf3c4f07f1b8e6d,_:Nf4e3055e181b49719e379280f96f4523
+ - Shape geojson:FeatureShape: _:N0640db1d5f044a9292041f328867a640,_:N2abe92fcea994be5be1de52ec6444217,_:N2ee1b7e02de14167a4d0634302e2a7c8,_:N3af5fed443f049f8a2af62a0bd35f882,_:N7136e675e5be451b9bec0e328bfedc1f,_:N8d6524b91ec9495c862621187c20147c,_:Nac26f95b82f24ef99d39e2654e017d2a,_:Nb185282c35ee42fd8e6fd0ebf943e4c2,_:Nb60b9d2f6add4f009a2763283d22624e,_:Nb6da4f216e3346bb9b0afef8faab1837,_:Nb97bcac67e6b41c0afbadb0d9031c1ca,_:Nc580fc9621fb42f6adb01324bec5bf8d,_:Nea02cd27a2b341e88f1ff6dd7e79bad7
  - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
  - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
  - Shape geojson:GeometryShape: *none*
@@ -96,7 +96,7 @@ Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/fea
 
 Validation result for https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl: no results
 Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl:
- - Shape geojson:FeatureCollectionShape: _:Ncca8ed0b8c6c4f8f91d37f7d2c37e702
+ - Shape geojson:FeatureCollectionShape: _:N9884ca07156143dcbd58fcd9e8422c2b
  - Shape geojson:FeatureShape: *none*
  - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
  - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
