@@ -1,5 +1,4 @@
 Validation report for ogc.bbr.examples.rules.topo-edges - Topo rules examples
-Generated 2026-12-02T17:27:44.078771+00:00
 === General ===
 Test was expected to fail and it did.
 === End General ===
@@ -24,7 +23,7 @@ Validation result for https://ogcincubator.github.io/topo-feature/_sources/featu
 ** Validation error **
 Violation (sh:SPARQLConstraintComponent):
   Source shape: toporules:testTopoLinesReferencePoints
-  Focus node: _:N7f2f79d66500403e9d7d4f98a3f8c4be
+  Focus node: _:cbd1df6f7459383e94c7df48e297f403f73a83c914375993c9207ad92f87b79c57
   Result path: geojson:topology
   Value: <file:///github/workspace/e2>
   Message: Lines topologies must reference points within current graph closure.
@@ -32,44 +31,44 @@ Violation (sh:SPARQLConstraintComponent):
 ** Validation error **
 Violation (sh:SPARQLConstraintComponent):
   Source shape: toporules:testTopoReferencesExist
-  Focus node: _:N7f2f79d66500403e9d7d4f98a3f8c4be
+  Focus node: _:cbd1df6f7459383e94c7df48e297f403f73a83c914375993c9207ad92f87b79c57
   Result path: topo:relatedFeatures
   Value: <file:///github/workspace/e2>
   Message: Referenced features must be present within current graph closure for  topological feature.
 Focus nodes for https://ogcincubator.github.io/topo-feature/_sources/features/topo-feature-collection/tests/topo-refs-exist.shacl:
+ - Shape toporules:testTopoDirectedReferencesExist: *none*
  - Shape toporules:testTopoEdgesReferencePoints: <file:///github/workspace/LineP1P2>/geojson:topology
  - Shape toporules:testTopoLinesReferencePoints: <file:///github/workspace/LineP1P2>/geojson:topology
- - Shape toporules:testTopoDirectedReferencesExist: *none*
  - Shape toporules:testTopoReferencesExist: <file:///github/workspace/LineP1P2>/geojson:topology
 
 Validation result for https://ogcincubator.github.io/topo-feature/_sources/features/topo-feature/tests/geometry-coordinates.shacl: no results
 Focus nodes for https://ogcincubator.github.io/topo-feature/_sources/features/topo-feature/tests/geometry-coordinates.shacl:
- - Shape _:n8afaf86abfd3433dbb99dd93ae9396d9b3: <file:///github/workspace/e1>/geojson:geometry
- - Shape _:n8afaf86abfd3433dbb99dd93ae9396d9b1: <file:///github/workspace/e1>/geojson:geometry
+ - Shape _:cb621e57dc8e1f228c10c1c84c710fb27c3bcdf6466680a8bcf12f93e1abba01da: <file:///github/workspace/e1>/geojson:geometry
+ - Shape _:cb7cb65a54e9ebaca31171465b053db0813e8b8e55a7280f532d17e506da111d93: <file:///github/workspace/e1>/geojson:geometry
 
 Validation result for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl: no results
 Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:
- - Shape geojson:FeatureShape: <file:///github/workspace/e1>,<file:///github/workspace/LineP1P2>
+ - Shape geojson:FeatureShape: <file:///github/workspace/LineP1P2>,<file:///github/workspace/e1>
  - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
- - Shape geojson:LinkShape: *none*
  - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
  - Shape geojson:GeometryShape: *none*
+ - Shape geojson:LinkShape: *none*
 
 Validation result for https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl: no results
 Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl:
- - Shape geojson:FeatureShape: *none*
- - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
- - Shape geojson:LinkShape: *none*
- - Shape geojson:GeometryShape: *none*
- - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
  - Shape geojson:FeatureCollectionShape: *none*
+ - Shape geojson:FeatureShape: *none*
+ - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
+ - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
+ - Shape geojson:GeometryShape: *none*
+ - Shape geojson:LinkShape: *none*
 
 Validation result for https://ogcincubator.github.io/topo-feature/_sources/ontology/shapes.shacl: no results
 Focus nodes for https://ogcincubator.github.io/topo-feature/_sources/ontology/shapes.shacl:
- - Shape :RadiusRequiredShape: *none*
+ - Shape :DirectedReferencesShape: *none*
  - Shape :OrientedArcShape: *none*
  - Shape :OrientedReferenceShape: *none*
- - Shape :DirectedReferencesShape: *none*
+ - Shape :RadiusRequiredShape: *none*
 
 === End SHACL ===
 

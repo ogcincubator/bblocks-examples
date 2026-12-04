@@ -1,0 +1,80 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.examples.transforms.pluggable-transforms.wrapper",
+  "name": "Pluggable transforms - Message envelope (wrapper)",
+  "abstract": "A generic message envelope whose payload is left open. Its Markdown transform renders the envelope and hands the payload to another transform, chosen by a profile (or any other caller). Part of the 'Pluggable transforms' example, explained in 'Pluggable transforms - Sensor reading message (profile)'.",
+  "status": "under-development",
+  "dateTimeAddition": "2026-12-02T00:00:00Z",
+  "itemClass": "schema",
+  "version": "0.1",
+  "dateOfLastChange": "2026-12-04",
+  "maturity": "development",
+  "scope": "unstable",
+  "tags": [
+    "transforms",
+    "examples",
+    "profiles"
+  ],
+  "group": "Transform patterns",
+  "shaclShapes": {},
+  "schema": {
+    "application/yaml": "https://ogcincubator.github.io/bblocks-examples/build/annotated/bbr/examples/transforms/pluggable-transforms/wrapper/schema.yaml",
+    "application/json": "https://ogcincubator.github.io/bblocks-examples/build/annotated/bbr/examples/transforms/pluggable-transforms/wrapper/schema.json"
+  },
+  "sourceSchema": "https://ogcincubator.github.io/bblocks-examples/_sources/transforms/pluggable-transforms/wrapper/schema.yaml",
+  "resolvedSchemaProperties": "https://ogcincubator.github.io/bblocks-examples/build/annotated/bbr/examples/transforms/pluggable-transforms/wrapper/resolvedProperties.json",
+  "sourceFiles": "https://ogcincubator.github.io/bblocks-examples/_sources/transforms/pluggable-transforms/wrapper/",
+  "validationPassed": true,
+  "testOutputs": "https://github.com/ogcincubator/bblocks-examples/blob/master/build/tests/bbr/examples/transforms/pluggable-transforms/wrapper/",
+  "transforms": [
+    {
+      "id": "to-markdown",
+      "description": "Renders the envelope as Markdown and delegates the payload to the transform named in the \"payload_transform\" metadata entry (a [bblockId, transformId] pair). Without one, the payload is rendered as a JSON code block. See this building block's description for the full contract.\n",
+      "type": "python",
+      "inputs": {
+        "mediaTypes": [
+          {
+            "mimeType": "application/json",
+            "label": "JSON",
+            "defaultExtension": "json"
+          }
+        ]
+      },
+      "outputs": {
+        "mediaTypes": [
+          {
+            "mimeType": "text/markdown",
+            "defaultExtension": "md"
+          }
+        ]
+      },
+      "code": "import json\n\ndoc = json.loads(input_data)\nmeta = transform_metadata.metadata\nlevel = int(meta.get('heading_level') or 1)\nh = '#' * level\n\nparts = [\n    f\"{h} Message {doc.get('messageId', '(no id)')}\",\n    '',\n    f\"- **Sent at:** {doc.get('sentAt', '-')}\",\n    f\"- **Sender:** {doc.get('sender', '-')}\",\n    '',\n]\n\npayload_json = json.dumps(doc.get('payload'), indent=2)\npayload_transform = meta.get('payload_transform')\nif payload_transform:\n    # The pluggable part: a transform chosen by the caller, looked up by reference.\n    bblock_id, transform_id = payload_transform\n    render_payload = get_transformer(bblock_id, transform_id)\n    payload_md = render_payload(\n        payload_json,\n        source_mime_type='application/json',\n        extra_metadata={'heading_level': level + 1},\n    )\nelse:\n    # Default when no payload transform is given (e.g., on this block's own examples).\n    payload_md = f\"{h}# Payload\\n\\n```json\\n{payload_json}\\n```\"\n\nparts.append(payload_md.strip())\noutput_data = '\\n'.join(parts) + '\\n'\n"
+    }
+  ],
+  "description": "A generic message envelope: a message ID, a timestamp, an optional sender, and a `payload` that\ncan be anything.\n\nThis building block is the **wrapper** in the pluggable transforms example. For the full\nexplanation of the pattern, start at\n[Pluggable transforms - Sensor reading message (profile)](bblocks://ogc.bbr.examples.transforms.pluggable-transforms.profile).\n\nIts `to-markdown` transform renders the envelope fields itself, and hands the payload to another\ntransform, chosen by a profile (or any other caller). That way, the wrapper doesn't need to know what\nits payloads will be, and profiles of it don't need to copy its rendering logic.\n\n## The payload transform contract\n\nA transform used to render the payload must follow this contract:\n\n| | |\n| --- | --- |\n| **How it is selected** | `payload_transform` metadata entry on the wrapper's transform: a `[bblockId, transformId]` pair. |\n| **Input** | The value of `payload`, serialized as JSON (`source_mime_type` is `application/json`). |\n| **Extra metadata it receives** | `heading_level`: the Markdown heading level the payload section should start at. |\n| **Output** | A Markdown fragment, which the wrapper inserts after the envelope fields. |\n| **When none is given** | The wrapper renders the payload as a JSON code block. This is what happens on this building block's own examples. |\n\nThe wrapper's transform honors `heading_level` too, so a wrapper can in turn be used as another\nwrapper's payload transform.\n\nNothing enforces this contract: it's an agreement between the wrapper's transform and the\ntransforms passed to it, which is why it is documented here.\n",
+  "examples": [
+    {
+      "title": "Envelope with an arbitrary payload",
+      "content": "The wrapper on its own does not know what its payload is. When its `to-markdown` transform\nruns without a payload transform (as it does here), it falls back to rendering the payload\nas a JSON code block.\n",
+      "snippets": [
+        {
+          "language": "json",
+          "url": "https://ogcincubator.github.io/bblocks-examples/build/tests/bbr/examples/transforms/pluggable-transforms/wrapper/example_1_1.json",
+          "transformResults": {
+            "to-markdown": {
+              "success": true,
+              "sizeBytes": 141,
+              "url": "https://ogcincubator.github.io/bblocks-examples/build/tests/bbr/examples/transforms/pluggable-transforms/wrapper/transforms/example_1_1.to-markdown.md"
+            }
+          },
+          "sizeBytes": 145,
+          "code": "{\n  \"messageId\": \"msg-0001\",\n  \"sentAt\": \"2026-12-02T10:15:00Z\",\n  \"sender\": \"gateway-01\",\n  \"payload\": {\n    \"note\": \"anything goes here\"\n  }\n}\n"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ndescription: 'A generic message envelope. The envelope fields are fixed; \"payload\"\n  is a generic entry that profiles of this building block fill in with a concrete\n  schema.\n\n  '\ntype: object\nrequired:\n- messageId\n- sentAt\n- payload\nproperties:\n  messageId:\n    type: string\n  sentAt:\n    type: string\n    format: date-time\n  sender:\n    type: string\n  payload:\n    description: Generic entry. Any JSON value is accepted here; profiles constrain\n      it.\nx-bblocks-metadata:\n  itemIdentifier: ogc.bbr.examples.transforms.pluggable-transforms.wrapper\n  register: https://ogcincubator.github.io/bblocks-examples/build/register.json\n  version: '0.1'\n  dateOfLastChange: '2026-12-04'\n",
+  "gitRepository": "https://github.com/ogcincubator/bblocks-examples",
+  "gitPath": "_sources/transforms/pluggable-transforms/wrapper"
+}

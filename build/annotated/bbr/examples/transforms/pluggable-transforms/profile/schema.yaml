@@ -1,0 +1,13 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+description: A message envelope whose payload is a sensor reading.
+allOf:
+- $ref: https://ogcincubator.github.io/bblocks-examples/build/annotated/bbr/examples/transforms/pluggable-transforms/wrapper/schema.yaml
+- type: object
+  properties:
+    payload:
+      $ref: https://ogcincubator.github.io/bblocks-examples/build/annotated/bbr/examples/transforms/pluggable-transforms/component/schema.yaml
+x-bblocks-metadata:
+  itemIdentifier: ogc.bbr.examples.transforms.pluggable-transforms.profile
+  register: https://ogcincubator.github.io/bblocks-examples/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2026-12-04'

@@ -1,5 +1,4 @@
 Validation report for ogc.bbr.examples.linkeddata.forestStandFeature - Semantic Feature
-Generated 2026-12-02T17:27:36.981568+00:00
 === General ===
 Test was expected to fail and it did.
 === End General ===
@@ -81,19 +80,19 @@ Validation result for _sources/linkeddata/forestStandFeature/shapes.shacl: 1 vio
 ** Validation error **
 Violation (sh:MinCountConstraintComponent):
   Source shape: <https://example.com/focal/feature-lesniTyp>/sh:property "lesniTyp" (path focal-prop:lesniTyp)
-  Focus node: _:N399d836a3fa74814bd2e704517650f35
+  Focus node: _:cb7dd2fb680efb640a0f6add6c9c0df7a24f6a1feb86bfc7333d4e0519cb5ed6939
   Result path: focal-prop:lesniTyp
   Message: Every geojson:Feature must have at least one focal-prop:lesniTyp whose value is an IRI resource.
 Focus nodes for _sources/linkeddata/forestStandFeature/shapes.shacl:
- - Shape <https://example.com/focal/feature-lesniTyp>: _:N399d836a3fa74814bd2e704517650f35
+ - Shape <https://example.com/focal/feature-lesniTyp>: _:cb7dd2fb680efb640a0f6add6c9c0df7a24f6a1feb86bfc7333d4e0519cb5ed6939
 
 Validation result for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl: no results
 Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:
- - Shape geojson:FeatureShape: _:N399d836a3fa74814bd2e704517650f35
+ - Shape geojson:FeatureShape: _:cb7dd2fb680efb640a0f6add6c9c0df7a24f6a1feb86bfc7333d4e0519cb5ed6939
  - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
- - Shape geojson:LinkShape: *none*
  - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
  - Shape geojson:GeometryShape: *none*
+ - Shape geojson:LinkShape: *none*
 
 === End SHACL ===
 

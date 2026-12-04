@@ -2,8 +2,7 @@
   "title": "Validation report for ogc.bbr.examples.transforms.transforms-example - Transforms example",
   "bblockName": "Transforms example",
   "bblockId": "ogc.bbr.examples.transforms.transforms-example",
-  "generated": "2026-12-02T17:27:35.885192+00:00",
-  "result": true,
+  "result": false,
   "items": [
     {
       "source": {
@@ -71,16 +70,54 @@
         "snippetIndex": 1,
         "language": "application/xml"
       },
-      "result": true,
+      "result": false,
       "hasWarnings": false,
-      "sections": []
+      "sections": [
+        {
+          "name": "UNKNOWN",
+          "title": "Unknown errors",
+          "entries": [
+            {
+              "exception": "TypeError",
+              "isError": true,
+              "message": "Traceback (most recent call last):\n,  File \"/src/ogc/bblocks/validate.py\", line 346, in _validate_resource\n    result = validator.validate(filename, output_filename, report,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n,  File \"/src/ogc/bblocks/validation/rdf.py\", line 618, in validate\n    graph = self._load_graph(filename, output_filename, report,\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n,  File \"/src/ogc/bblocks/validation/rdf.py\", line 606, in _load_graph\n    return canonicalize_graph(graph)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n,  File \"/src/ogc/bblocks/util.py\", line 53, in canonicalize_graph\n    bnode_count = len({term for triple in graph for term in triple if isinstance(term, BNode)})\n                                          ^^^^^\n,TypeError: 'bool' object is not iterable\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": {
+        "type": "EXAMPLE",
+        "requireFail": false,
+        "filename": "build/tests/bbr/examples/transforms/transforms-example/example_3_1.html",
+        "url": "https://ogcincubator.github.io/bblocks-examples/build/tests/bbr/examples/transforms/transforms-example/example_3_1.html",
+        "exampleIndex": 3,
+        "snippetIndex": 1,
+        "language": "html"
+      },
+      "result": false,
+      "hasWarnings": false,
+      "sections": [
+        {
+          "name": "UNKNOWN",
+          "title": "Unknown errors",
+          "entries": [
+            {
+              "exception": "TypeError",
+              "isError": true,
+              "message": "Traceback (most recent call last):\n,  File \"/src/ogc/bblocks/validate.py\", line 346, in _validate_resource\n    result = validator.validate(filename, output_filename, report,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n,  File \"/src/ogc/bblocks/validation/rdf.py\", line 618, in validate\n    graph = self._load_graph(filename, output_filename, report,\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n,  File \"/src/ogc/bblocks/validation/rdf.py\", line 606, in _load_graph\n    return canonicalize_graph(graph)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n,  File \"/src/ogc/bblocks/util.py\", line 53, in canonicalize_graph\n    bnode_count = len({term for triple in graph for term in triple if isinstance(term, BNode)})\n                                          ^^^^^\n,TypeError: 'bool' object is not iterable\n"
+            }
+          ]
+        }
+      ]
     }
   ],
   "globalErrors": {},
   "hasWarnings": false,
   "counts": {
-    "total": 2,
-    "passed": 2,
-    "failed": 0
+    "total": 3,
+    "passed": 1,
+    "failed": 2
   }
 }

@@ -1,5 +1,4 @@
 Validation report for ogc.geo.features.feature - Feature
-Generated 2026-12-02T17:27:46.018197+00:00
 === Files ===
 Using example_1_1.python-geojson.geojson from transform outputs
 JSON-LD context is present - uplifting
@@ -14,11 +13,11 @@ Validation passed
 === SHACL ===
 Validation result for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl: no results
 Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:
- - Shape geojson:FeatureShape: _:Nc0313db8b9974b2283e607547fa20428
+ - Shape geojson:FeatureShape: _:cb13068e1f1059f30e2558a87bad79ed6b8508dea2c0ff6e13a0a0e1c5aa33c6efd
  - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
- - Shape geojson:LinkShape: *none*
  - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
  - Shape geojson:GeometryShape: *none*
+ - Shape geojson:LinkShape: *none*
 
 === End SHACL ===
 

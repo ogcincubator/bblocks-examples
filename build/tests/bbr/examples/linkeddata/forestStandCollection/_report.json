@@ -2,7 +2,6 @@
   "title": "Validation report for ogc.bbr.examples.linkeddata.forestStandCollection - Forest Stand Feature Collection",
   "bblockName": "Forest Stand Feature Collection",
   "bblockId": "ogc.bbr.examples.linkeddata.forestStandCollection",
-  "generated": "2026-12-02T17:27:41.121002+00:00",
   "result": true,
   "items": [
     {
@@ -88,7 +87,7 @@
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "N5d41ffaf03a74a1eb90f04e5bf4e5dd3",
+              "focusNode": "Nf4e3055e181b49719e379280f96f4523",
               "resultPath": "focal-prop:lesniTyp",
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
               "sourceShape": null,
@@ -98,31 +97,31 @@
               "shaclFile": "_sources/linkeddata/forestStandFeature/shapes.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:MinCountConstraintComponent):\n  Source shape: <https://example.com/focal/feature-lesniTyp>/sh:property \"lesniTyp\" (path focal-prop:lesniTyp)\n  Focus node: _:N5d41ffaf03a74a1eb90f04e5bf4e5dd3\n  Result path: focal-prop:lesniTyp\n  Message: Every geojson:Feature must have at least one focal-prop:lesniTyp whose value is an IRI resource."
+              "message": "Violation (sh:MinCountConstraintComponent):\n  Source shape: <https://example.com/focal/feature-lesniTyp>/sh:property \"lesniTyp\" (path focal-prop:lesniTyp)\n  Focus node: _:Nf4e3055e181b49719e379280f96f4523\n  Result path: focal-prop:lesniTyp\n  Message: Every geojson:Feature must have at least one focal-prop:lesniTyp whose value is an IRI resource."
             },
             {
               "shaclFile": "_sources/linkeddata/forestStandFeature/shapes.shacl",
               "focusNodes": {
                 "<https://example.com/focal/feature-lesniTyp>": {
                   "nodes": [
-                    "_:N6f56fce81d224594b5315bf060616a25",
-                    "_:Na0652ffbed6c4c1c945562a37411e7d3",
-                    "_:N73612beeaca54d04a9aeaef4a5fcf240",
-                    "_:Na2212042d2a8492aa5bf1cda20da1aa9",
-                    "_:N0afb0a9e5b12424cb21fc4536605ea13",
-                    "_:N7c2d1184757f4a19abf379382192b41b",
-                    "_:N0b1fcd9af3034629a5bd91f19c3c2e9c",
-                    "_:Na5437f6112b743c68a3c502148962ebd",
-                    "_:Nb8a066cfc4b74a23b1fe1fc8edb905d6",
-                    "_:N7242b0c4da0645068648e9c63ef2184c",
-                    "_:N5d41ffaf03a74a1eb90f04e5bf4e5dd3",
-                    "_:Nf215fb7e0ee944a3ae5f71096ff78bac",
-                    "_:N182aa4824e26476484b78f3384f3a632"
+                    "_:N0c2e7d85567446878378f718458039ab",
+                    "_:N0f9efc6542a247a8b877b37fc02ec478",
+                    "_:N1d34d5f3fd0f41069ad4a8a65009034d",
+                    "_:N30992b80fef84836b4bb36d2110009b7",
+                    "_:N6b29df0530144e0b8a9e94989860cf81",
+                    "_:N8924bb8245ad4dc2baa2b7774a3839a9",
+                    "_:N9cc3d72c689040c89bb558d88cc4369d",
+                    "_:Na60afb475b024aa3b5b7802f616c7eeb",
+                    "_:Nac477d22427045118d3414f6a2eb1f9f",
+                    "_:Nbed17acfcbc34d9f95bdc2aaa631ae74",
+                    "_:Neb44f6fa0c58401fa3d7f67e013f1730",
+                    "_:Nf359d0afbb214c6b9cf3c4f07f1b8e6d",
+                    "_:Nf4e3055e181b49719e379280f96f4523"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/linkeddata/forestStandFeature/shapes.shacl:\n - Shape <https://example.com/focal/feature-lesniTyp>: _:N6f56fce81d224594b5315bf060616a25,_:Na0652ffbed6c4c1c945562a37411e7d3,_:N73612beeaca54d04a9aeaef4a5fcf240,_:Na2212042d2a8492aa5bf1cda20da1aa9,_:N0afb0a9e5b12424cb21fc4536605ea13,_:N7c2d1184757f4a19abf379382192b41b,_:N0b1fcd9af3034629a5bd91f19c3c2e9c,_:Na5437f6112b743c68a3c502148962ebd,_:Nb8a066cfc4b74a23b1fe1fc8edb905d6,_:N7242b0c4da0645068648e9c63ef2184c,_:N5d41ffaf03a74a1eb90f04e5bf4e5dd3,_:Nf215fb7e0ee944a3ae5f71096ff78bac,_:N182aa4824e26476484b78f3384f3a632\n"
+              "message": "Focus nodes for _sources/linkeddata/forestStandFeature/shapes.shacl:\n - Shape <https://example.com/focal/feature-lesniTyp>: _:N0c2e7d85567446878378f718458039ab,_:N0f9efc6542a247a8b877b37fc02ec478,_:N1d34d5f3fd0f41069ad4a8a65009034d,_:N30992b80fef84836b4bb36d2110009b7,_:N6b29df0530144e0b8a9e94989860cf81,_:N8924bb8245ad4dc2baa2b7774a3839a9,_:N9cc3d72c689040c89bb558d88cc4369d,_:Na60afb475b024aa3b5b7802f616c7eeb,_:Nac477d22427045118d3414f6a2eb1f9f,_:Nbed17acfcbc34d9f95bdc2aaa631ae74,_:Neb44f6fa0c58401fa3d7f67e013f1730,_:Nf359d0afbb214c6b9cf3c4f07f1b8e6d,_:Nf4e3055e181b49719e379280f96f4523\n"
             },
             {
               "op": "shacl-report",
@@ -136,25 +135,22 @@
               "focusNodes": {
                 "geojson:FeatureShape": {
                   "nodes": [
-                    "_:N6f56fce81d224594b5315bf060616a25",
-                    "_:Na0652ffbed6c4c1c945562a37411e7d3",
-                    "_:N73612beeaca54d04a9aeaef4a5fcf240",
-                    "_:Na2212042d2a8492aa5bf1cda20da1aa9",
-                    "_:N0afb0a9e5b12424cb21fc4536605ea13",
-                    "_:N7c2d1184757f4a19abf379382192b41b",
-                    "_:N0b1fcd9af3034629a5bd91f19c3c2e9c",
-                    "_:Na5437f6112b743c68a3c502148962ebd",
-                    "_:Nb8a066cfc4b74a23b1fe1fc8edb905d6",
-                    "_:N7242b0c4da0645068648e9c63ef2184c",
-                    "_:N5d41ffaf03a74a1eb90f04e5bf4e5dd3",
-                    "_:Nf215fb7e0ee944a3ae5f71096ff78bac",
-                    "_:N182aa4824e26476484b78f3384f3a632"
+                    "_:N0c2e7d85567446878378f718458039ab",
+                    "_:N0f9efc6542a247a8b877b37fc02ec478",
+                    "_:N1d34d5f3fd0f41069ad4a8a65009034d",
+                    "_:N30992b80fef84836b4bb36d2110009b7",
+                    "_:N6b29df0530144e0b8a9e94989860cf81",
+                    "_:N8924bb8245ad4dc2baa2b7774a3839a9",
+                    "_:N9cc3d72c689040c89bb558d88cc4369d",
+                    "_:Na60afb475b024aa3b5b7802f616c7eeb",
+                    "_:Nac477d22427045118d3414f6a2eb1f9f",
+                    "_:Nbed17acfcbc34d9f95bdc2aaa631ae74",
+                    "_:Neb44f6fa0c58401fa3d7f67e013f1730",
+                    "_:Nf359d0afbb214c6b9cf3c4f07f1b8e6d",
+                    "_:Nf4e3055e181b49719e379280f96f4523"
                   ]
                 },
                 "geojson:GeometryShape/sh:or/rdf:first": {
-                  "nodes": []
-                },
-                "geojson:LinkShape": {
                   "nodes": []
                 },
                 "geojson:GeometryShape/sh:or/rdf:rest/rdf:first": {
@@ -162,10 +158,13 @@
                 },
                 "geojson:GeometryShape": {
                   "nodes": []
+                },
+                "geojson:LinkShape": {
+                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:\n - Shape geojson:FeatureShape: _:N6f56fce81d224594b5315bf060616a25,_:Na0652ffbed6c4c1c945562a37411e7d3,_:N73612beeaca54d04a9aeaef4a5fcf240,_:Na2212042d2a8492aa5bf1cda20da1aa9,_:N0afb0a9e5b12424cb21fc4536605ea13,_:N7c2d1184757f4a19abf379382192b41b,_:N0b1fcd9af3034629a5bd91f19c3c2e9c,_:Na5437f6112b743c68a3c502148962ebd,_:Nb8a066cfc4b74a23b1fe1fc8edb905d6,_:N7242b0c4da0645068648e9c63ef2184c,_:N5d41ffaf03a74a1eb90f04e5bf4e5dd3,_:Nf215fb7e0ee944a3ae5f71096ff78bac,_:N182aa4824e26476484b78f3384f3a632\n - Shape geojson:GeometryShape/sh:or/rdf:first: *none*\n - Shape geojson:LinkShape: *none*\n - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*\n - Shape geojson:GeometryShape: *none*\n"
+              "message": "Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:\n - Shape geojson:FeatureShape: _:N0c2e7d85567446878378f718458039ab,_:N0f9efc6542a247a8b877b37fc02ec478,_:N1d34d5f3fd0f41069ad4a8a65009034d,_:N30992b80fef84836b4bb36d2110009b7,_:N6b29df0530144e0b8a9e94989860cf81,_:N8924bb8245ad4dc2baa2b7774a3839a9,_:N9cc3d72c689040c89bb558d88cc4369d,_:Na60afb475b024aa3b5b7802f616c7eeb,_:Nac477d22427045118d3414f6a2eb1f9f,_:Nbed17acfcbc34d9f95bdc2aaa631ae74,_:Neb44f6fa0c58401fa3d7f67e013f1730,_:Nf359d0afbb214c6b9cf3c4f07f1b8e6d,_:Nf4e3055e181b49719e379280f96f4523\n - Shape geojson:GeometryShape/sh:or/rdf:first: *none*\n - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*\n - Shape geojson:GeometryShape: *none*\n - Shape geojson:LinkShape: *none*\n"
             },
             {
               "op": "shacl-report",
@@ -177,29 +176,29 @@
             {
               "shaclFile": "https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl",
               "focusNodes": {
+                "geojson:FeatureCollectionShape": {
+                  "nodes": [
+                    "_:Ncca8ed0b8c6c4f8f91d37f7d2c37e702"
+                  ]
+                },
                 "geojson:FeatureShape": {
-                  "nodes": []
-                },
-                "geojson:GeometryShape/sh:or/rdf:rest/rdf:first": {
-                  "nodes": []
-                },
-                "geojson:LinkShape": {
-                  "nodes": []
-                },
-                "geojson:GeometryShape": {
                   "nodes": []
                 },
                 "geojson:GeometryShape/sh:or/rdf:first": {
                   "nodes": []
                 },
-                "geojson:FeatureCollectionShape": {
-                  "nodes": [
-                    "_:N353c5367fcb9443487239d75b698d1e8"
-                  ]
+                "geojson:GeometryShape/sh:or/rdf:rest/rdf:first": {
+                  "nodes": []
+                },
+                "geojson:GeometryShape": {
+                  "nodes": []
+                },
+                "geojson:LinkShape": {
+                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl:\n - Shape geojson:FeatureShape: *none*\n - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*\n - Shape geojson:LinkShape: *none*\n - Shape geojson:GeometryShape: *none*\n - Shape geojson:GeometryShape/sh:or/rdf:first: *none*\n - Shape geojson:FeatureCollectionShape: _:N353c5367fcb9443487239d75b698d1e8\n"
+              "message": "Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl:\n - Shape geojson:FeatureCollectionShape: _:Ncca8ed0b8c6c4f8f91d37f7d2c37e702\n - Shape geojson:FeatureShape: *none*\n - Shape geojson:GeometryShape/sh:or/rdf:first: *none*\n - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*\n - Shape geojson:GeometryShape: *none*\n - Shape geojson:LinkShape: *none*\n"
             }
           ]
         }
@@ -279,24 +278,24 @@
               "focusNodes": {
                 "<https://example.com/focal/feature-lesniTyp>": {
                   "nodes": [
-                    "_:N034b1bede79746b9b88b8d919ca975a3",
-                    "_:N27c3157cae824718ad12fd74327009fc",
-                    "_:N2c8d5ebfd07147d2a50873c78ff41bc8",
-                    "_:N46801ca5afc14a76933a56adce0cca06",
-                    "_:N5f2ccfcbe56b42c3b1948597e641b823",
-                    "_:Nd0650462e14a40438cf8aebfae994171",
-                    "_:Nf7e70878602e492e9d45207288fa99cb",
-                    "_:N529e3489b9bc47f486a4fa8cdf51e3e8",
-                    "_:Nc50bf856d7f244deb375838503742055",
-                    "_:N9362f68e45564b07a8d2b7ec29432fb5",
-                    "_:Nafb7a512eb7c4bb3be6a7717af0d92cc",
-                    "_:Nf163ad2e340840cfb1d5777da4871a40",
-                    "_:Nf0a3d31abd024595b05299bc55712ffa"
+                    "_:N1e3013ec3414426c80f070644662a435",
+                    "_:N1ffd5e1a65ca489cafe57d1ba2b0729f",
+                    "_:N33f2fabf650140c286a6b0c713931631",
+                    "_:N469e540f75d74be29c15b0361d7fe4d7",
+                    "_:N56e815de3dd94f2e9b6e5673efd973ba",
+                    "_:N580f878a2fb34fb8b032adc50adb76d7",
+                    "_:N74ea8de5642249909f0c90be486810df",
+                    "_:N7c32a1fc1d034e56af406d841560d131",
+                    "_:N9665ecb462014829bb17fd9caa332862",
+                    "_:Na0fbffcc3a9749f29fff4ecb39198feb",
+                    "_:Nb925d33f95604d2c809d9d17be706733",
+                    "_:Nbf1fd04c794d4e9f8c557785eee50aa0",
+                    "_:Nfd5dafaa1ef14ea9b8d1d2adcf9ed516"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/linkeddata/forestStandFeature/shapes.shacl:\n - Shape <https://example.com/focal/feature-lesniTyp>: _:N034b1bede79746b9b88b8d919ca975a3,_:N27c3157cae824718ad12fd74327009fc,_:N2c8d5ebfd07147d2a50873c78ff41bc8,_:N46801ca5afc14a76933a56adce0cca06,_:N5f2ccfcbe56b42c3b1948597e641b823,_:Nd0650462e14a40438cf8aebfae994171,_:Nf7e70878602e492e9d45207288fa99cb,_:N529e3489b9bc47f486a4fa8cdf51e3e8,_:Nc50bf856d7f244deb375838503742055,_:N9362f68e45564b07a8d2b7ec29432fb5,_:Nafb7a512eb7c4bb3be6a7717af0d92cc,_:Nf163ad2e340840cfb1d5777da4871a40,_:Nf0a3d31abd024595b05299bc55712ffa\n"
+              "message": "Focus nodes for _sources/linkeddata/forestStandFeature/shapes.shacl:\n - Shape <https://example.com/focal/feature-lesniTyp>: _:N1e3013ec3414426c80f070644662a435,_:N1ffd5e1a65ca489cafe57d1ba2b0729f,_:N33f2fabf650140c286a6b0c713931631,_:N469e540f75d74be29c15b0361d7fe4d7,_:N56e815de3dd94f2e9b6e5673efd973ba,_:N580f878a2fb34fb8b032adc50adb76d7,_:N74ea8de5642249909f0c90be486810df,_:N7c32a1fc1d034e56af406d841560d131,_:N9665ecb462014829bb17fd9caa332862,_:Na0fbffcc3a9749f29fff4ecb39198feb,_:Nb925d33f95604d2c809d9d17be706733,_:Nbf1fd04c794d4e9f8c557785eee50aa0,_:Nfd5dafaa1ef14ea9b8d1d2adcf9ed516\n"
             },
             {
               "op": "shacl-report",
@@ -310,25 +309,22 @@
               "focusNodes": {
                 "geojson:FeatureShape": {
                   "nodes": [
-                    "_:N034b1bede79746b9b88b8d919ca975a3",
-                    "_:N27c3157cae824718ad12fd74327009fc",
-                    "_:N2c8d5ebfd07147d2a50873c78ff41bc8",
-                    "_:N46801ca5afc14a76933a56adce0cca06",
-                    "_:N5f2ccfcbe56b42c3b1948597e641b823",
-                    "_:Nd0650462e14a40438cf8aebfae994171",
-                    "_:Nf7e70878602e492e9d45207288fa99cb",
-                    "_:N529e3489b9bc47f486a4fa8cdf51e3e8",
-                    "_:Nc50bf856d7f244deb375838503742055",
-                    "_:N9362f68e45564b07a8d2b7ec29432fb5",
-                    "_:Nafb7a512eb7c4bb3be6a7717af0d92cc",
-                    "_:Nf163ad2e340840cfb1d5777da4871a40",
-                    "_:Nf0a3d31abd024595b05299bc55712ffa"
+                    "_:N1e3013ec3414426c80f070644662a435",
+                    "_:N1ffd5e1a65ca489cafe57d1ba2b0729f",
+                    "_:N33f2fabf650140c286a6b0c713931631",
+                    "_:N469e540f75d74be29c15b0361d7fe4d7",
+                    "_:N56e815de3dd94f2e9b6e5673efd973ba",
+                    "_:N580f878a2fb34fb8b032adc50adb76d7",
+                    "_:N74ea8de5642249909f0c90be486810df",
+                    "_:N7c32a1fc1d034e56af406d841560d131",
+                    "_:N9665ecb462014829bb17fd9caa332862",
+                    "_:Na0fbffcc3a9749f29fff4ecb39198feb",
+                    "_:Nb925d33f95604d2c809d9d17be706733",
+                    "_:Nbf1fd04c794d4e9f8c557785eee50aa0",
+                    "_:Nfd5dafaa1ef14ea9b8d1d2adcf9ed516"
                   ]
                 },
                 "geojson:GeometryShape/sh:or/rdf:first": {
-                  "nodes": []
-                },
-                "geojson:LinkShape": {
                   "nodes": []
                 },
                 "geojson:GeometryShape/sh:or/rdf:rest/rdf:first": {
@@ -336,10 +332,13 @@
                 },
                 "geojson:GeometryShape": {
                   "nodes": []
+                },
+                "geojson:LinkShape": {
+                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:\n - Shape geojson:FeatureShape: _:N034b1bede79746b9b88b8d919ca975a3,_:N27c3157cae824718ad12fd74327009fc,_:N2c8d5ebfd07147d2a50873c78ff41bc8,_:N46801ca5afc14a76933a56adce0cca06,_:N5f2ccfcbe56b42c3b1948597e641b823,_:Nd0650462e14a40438cf8aebfae994171,_:Nf7e70878602e492e9d45207288fa99cb,_:N529e3489b9bc47f486a4fa8cdf51e3e8,_:Nc50bf856d7f244deb375838503742055,_:N9362f68e45564b07a8d2b7ec29432fb5,_:Nafb7a512eb7c4bb3be6a7717af0d92cc,_:Nf163ad2e340840cfb1d5777da4871a40,_:Nf0a3d31abd024595b05299bc55712ffa\n - Shape geojson:GeometryShape/sh:or/rdf:first: *none*\n - Shape geojson:LinkShape: *none*\n - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*\n - Shape geojson:GeometryShape: *none*\n"
+              "message": "Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:\n - Shape geojson:FeatureShape: _:N1e3013ec3414426c80f070644662a435,_:N1ffd5e1a65ca489cafe57d1ba2b0729f,_:N33f2fabf650140c286a6b0c713931631,_:N469e540f75d74be29c15b0361d7fe4d7,_:N56e815de3dd94f2e9b6e5673efd973ba,_:N580f878a2fb34fb8b032adc50adb76d7,_:N74ea8de5642249909f0c90be486810df,_:N7c32a1fc1d034e56af406d841560d131,_:N9665ecb462014829bb17fd9caa332862,_:Na0fbffcc3a9749f29fff4ecb39198feb,_:Nb925d33f95604d2c809d9d17be706733,_:Nbf1fd04c794d4e9f8c557785eee50aa0,_:Nfd5dafaa1ef14ea9b8d1d2adcf9ed516\n - Shape geojson:GeometryShape/sh:or/rdf:first: *none*\n - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*\n - Shape geojson:GeometryShape: *none*\n - Shape geojson:LinkShape: *none*\n"
             },
             {
               "op": "shacl-report",
@@ -351,29 +350,29 @@
             {
               "shaclFile": "https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl",
               "focusNodes": {
+                "geojson:FeatureCollectionShape": {
+                  "nodes": [
+                    "_:N4bea2e8a54db412593c89ebc0592766b"
+                  ]
+                },
                 "geojson:FeatureShape": {
-                  "nodes": []
-                },
-                "geojson:GeometryShape/sh:or/rdf:rest/rdf:first": {
-                  "nodes": []
-                },
-                "geojson:LinkShape": {
-                  "nodes": []
-                },
-                "geojson:GeometryShape": {
                   "nodes": []
                 },
                 "geojson:GeometryShape/sh:or/rdf:first": {
                   "nodes": []
                 },
-                "geojson:FeatureCollectionShape": {
-                  "nodes": [
-                    "_:N8672032a767144aeb120328c89e4d90c"
-                  ]
+                "geojson:GeometryShape/sh:or/rdf:rest/rdf:first": {
+                  "nodes": []
+                },
+                "geojson:GeometryShape": {
+                  "nodes": []
+                },
+                "geojson:LinkShape": {
+                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl:\n - Shape geojson:FeatureShape: *none*\n - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*\n - Shape geojson:LinkShape: *none*\n - Shape geojson:GeometryShape: *none*\n - Shape geojson:GeometryShape/sh:or/rdf:first: *none*\n - Shape geojson:FeatureCollectionShape: _:N8672032a767144aeb120328c89e4d90c\n"
+              "message": "Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl:\n - Shape geojson:FeatureCollectionShape: _:N4bea2e8a54db412593c89ebc0592766b\n - Shape geojson:FeatureShape: *none*\n - Shape geojson:GeometryShape/sh:or/rdf:first: *none*\n - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*\n - Shape geojson:GeometryShape: *none*\n - Shape geojson:LinkShape: *none*\n"
             }
           ]
         }

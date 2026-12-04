@@ -2,120 +2,8 @@
   "title": "Validation report for ogc.bbr.examples.validators.validator-plugins - Validator plugins example",
   "bblockName": "Validator plugins example",
   "bblockId": "ogc.bbr.examples.validators.validator-plugins",
-  "generated": "2026-12-02T17:27:36.349889+00:00",
-  "result": true,
+  "result": false,
   "items": [
-    {
-      "source": {
-        "type": "TEST_RESOURCE",
-        "requireFail": true,
-        "filename": "_sources/validators/validator-plugins/tests/corrupt-archive-fail.zip",
-        "url": "https://ogcincubator.github.io/bblocks-examples/_sources/validators/validator-plugins/tests/corrupt-archive-fail.zip",
-        "language": "zip"
-      },
-      "result": true,
-      "hasWarnings": false,
-      "sections": [
-        {
-          "name": "GENERAL",
-          "title": "General",
-          "entries": [
-            {
-              "op": "require-fail",
-              "isError": false,
-              "message": "Test was expected to fail and it did."
-            }
-          ]
-        },
-        {
-          "name": "PLUGIN",
-          "title": "Plugin",
-          "entries": [
-            {
-              "plugin": "bbplugin_sample_validators.ZipValidator",
-              "isError": true,
-              "severity": "error",
-              "message": "Invalid ZIP file: File is not a zip file"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "source": {
-        "type": "TEST_RESOURCE",
-        "requireFail": true,
-        "filename": "_sources/validators/validator-plugins/tests/invalid-geometry-fail.wkt",
-        "url": "https://ogcincubator.github.io/bblocks-examples/_sources/validators/validator-plugins/tests/invalid-geometry-fail.wkt",
-        "language": "wkt"
-      },
-      "result": true,
-      "hasWarnings": false,
-      "sections": [
-        {
-          "name": "GENERAL",
-          "title": "General",
-          "entries": [
-            {
-              "op": "require-fail",
-              "isError": false,
-              "message": "Test was expected to fail and it did."
-            }
-          ]
-        },
-        {
-          "name": "PLUGIN",
-          "title": "Plugin",
-          "entries": [
-            {
-              "plugin": "bbplugin_sample_validators.WktValidator",
-              "isError": true,
-              "severity": "error",
-              "message": "Geometry is topologically invalid: Self-intersection[5 5]"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "source": {
-        "type": "TEST_RESOURCE",
-        "requireFail": true,
-        "filename": "_sources/validators/validator-plugins/tests/invalid-xml-fail.xml",
-        "url": "https://ogcincubator.github.io/bblocks-examples/_sources/validators/validator-plugins/tests/invalid-xml-fail.xml",
-        "language": "xml"
-      },
-      "result": true,
-      "hasWarnings": false,
-      "sections": [
-        {
-          "name": "GENERAL",
-          "title": "General",
-          "entries": [
-            {
-              "op": "require-fail",
-              "isError": false,
-              "message": "Test was expected to fail and it did."
-            }
-          ]
-        },
-        {
-          "name": "PLUGIN",
-          "title": "Plugin",
-          "entries": [
-            {
-              "subsection": "schema.xsd",
-              "line": 4,
-              "column": 0,
-              "plugin": "bbplugin_sample_validators.XsdValidator",
-              "isError": true,
-              "severity": "error",
-              "message": "Element 'unexpectedElement': This element is not expected. Expected is ( srs ). (line 4)"
-            }
-          ]
-        }
-      ]
-    },
     {
       "source": {
         "type": "EXAMPLE",
@@ -126,18 +14,17 @@
         "snippetIndex": 1,
         "language": "application/zip"
       },
-      "result": true,
+      "result": false,
       "hasWarnings": false,
       "sections": [
         {
-          "name": "PLUGIN",
-          "title": "Plugin",
+          "name": "UNKNOWN",
+          "title": "Unknown errors",
           "entries": [
             {
-              "plugin": "bbplugin_sample_validators.ZipValidator",
-              "isError": false,
-              "severity": "info",
-              "message": "ZIP archive is valid (example_1_1.application.zip)"
+              "exception": "TypeError",
+              "isError": true,
+              "message": "Traceback (most recent call last):\n,  File \"/src/ogc/bblocks/validate.py\", line 346, in _validate_resource\n    result = validator.validate(filename, output_filename, report,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n,  File \"/src/ogc/bblocks/validation/rdf.py\", line 618, in validate\n    graph = self._load_graph(filename, output_filename, report,\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n,  File \"/src/ogc/bblocks/validation/rdf.py\", line 606, in _load_graph\n    return canonicalize_graph(graph)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n,  File \"/src/ogc/bblocks/util.py\", line 53, in canonicalize_graph\n    bnode_count = len({term for triple in graph for term in triple if isinstance(term, BNode)})\n                                          ^^^^^\n,TypeError: 'bool' object is not iterable\n"
             }
           ]
         }
@@ -153,18 +40,17 @@
         "snippetIndex": 1,
         "language": "text/wkt"
       },
-      "result": true,
+      "result": false,
       "hasWarnings": false,
       "sections": [
         {
-          "name": "PLUGIN",
-          "title": "Plugin",
+          "name": "UNKNOWN",
+          "title": "Unknown errors",
           "entries": [
             {
-              "plugin": "bbplugin_sample_validators.WktValidator",
-              "isError": false,
-              "severity": "info",
-              "message": "WKT geometry is valid (type: Polygon)"
+              "exception": "TypeError",
+              "isError": true,
+              "message": "Traceback (most recent call last):\n,  File \"/src/ogc/bblocks/validate.py\", line 346, in _validate_resource\n    result = validator.validate(filename, output_filename, report,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n,  File \"/src/ogc/bblocks/validation/rdf.py\", line 618, in validate\n    graph = self._load_graph(filename, output_filename, report,\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n,  File \"/src/ogc/bblocks/validation/rdf.py\", line 606, in _load_graph\n    return canonicalize_graph(graph)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n,  File \"/src/ogc/bblocks/util.py\", line 53, in canonicalize_graph\n    bnode_count = len({term for triple in graph for term in triple if isinstance(term, BNode)})\n                                          ^^^^^\n,TypeError: 'bool' object is not iterable\n"
             }
           ]
         }
@@ -180,19 +66,17 @@
         "snippetIndex": 1,
         "language": "application/xml"
       },
-      "result": true,
+      "result": false,
       "hasWarnings": false,
       "sections": [
         {
-          "name": "PLUGIN",
-          "title": "Plugin",
+          "name": "UNKNOWN",
+          "title": "Unknown errors",
           "entries": [
             {
-              "subsection": "schema.xsd",
-              "plugin": "bbplugin_sample_validators.XsdValidator",
-              "isError": false,
-              "severity": "info",
-              "message": "Document is valid against 'schema.xsd'"
+              "exception": "TypeError",
+              "isError": true,
+              "message": "Traceback (most recent call last):\n,  File \"/src/ogc/bblocks/validate.py\", line 346, in _validate_resource\n    result = validator.validate(filename, output_filename, report,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n,  File \"/src/ogc/bblocks/validation/rdf.py\", line 618, in validate\n    graph = self._load_graph(filename, output_filename, report,\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n,  File \"/src/ogc/bblocks/validation/rdf.py\", line 606, in _load_graph\n    return canonicalize_graph(graph)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n,  File \"/src/ogc/bblocks/util.py\", line 53, in canonicalize_graph\n    bnode_count = len({term for triple in graph for term in triple if isinstance(term, BNode)})\n                                          ^^^^^\n,TypeError: 'bool' object is not iterable\n"
             }
           ]
         }
@@ -202,8 +86,8 @@
   "globalErrors": {},
   "hasWarnings": false,
   "counts": {
-    "total": 6,
-    "passed": 6,
-    "failed": 0
+    "total": 3,
+    "passed": 0,
+    "failed": 3
   }
 }

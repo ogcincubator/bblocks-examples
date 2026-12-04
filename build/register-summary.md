@@ -52,6 +52,18 @@ A base building block binding 'note' and 'label' to generic SKOS predicates, to 
 
 A sample building block to show how semantic uplift can be customized
 
+### `ogc.bbr.examples.transforms.pluggable-transforms.component` — Pluggable transforms - Sensor reading (component)
+
+**Type:** schema
+
+A sensor reading with its own Markdown transform, which works on standalone readings and also as the payload transform plugged into 'Pluggable transforms - Message envelope (wrapper)'. Part of the 'Pluggable transforms' example, explained in 'Pluggable transforms - Sensor reading message (profile)'.
+
+### `ogc.bbr.examples.transforms.pluggable-transforms.wrapper` — Pluggable transforms - Message envelope (wrapper)
+
+**Type:** schema
+
+A generic message envelope whose payload is left open. Its Markdown transform renders the envelope and hands the payload to another transform, chosen by a profile (or any other caller). Part of the 'Pluggable transforms' example, explained in 'Pluggable transforms - Sensor reading message (profile)'.
+
 ### `ogc.bbr.examples.transforms.transforms-example` — Transforms example
 
 **Type:** schema
@@ -63,18 +75,6 @@ A sample building block to showcase transforms
 **Type:** schema
 
 Demonstrates calling a component bblock's Python transform from a composite bblock using get_transformer.
-
-### `ogc.bbr.examples.transforms.visitor-pattern.component` — Visitor pattern - Component
-
-**Type:** schema
-
-A sensor reading with its own Markdown transform. The transform works on standalone readings and also as the payload transform of the 'Visitor pattern - Wrapper' envelope.
-
-### `ogc.bbr.examples.transforms.visitor-pattern.wrapper` — Visitor pattern - Wrapper
-
-**Type:** schema
-
-A generic message envelope whose payload is left open, with a Markdown transform that renders the envelope and delegates the payload to a transform chosen by the caller (a visitor-like pattern built on get_transformer).
 
 ### `ogc.bbr.examples.validators.validator-plugins` — Validator plugins example
 
@@ -100,11 +100,11 @@ Example schema defining the properties of a forest stand, including forest type 
 
 A profile of 'Override Binding - Base' that narrows its inherited 'note' and 'label' bindings by redeclaring them in its own context.jsonld.
 
-### `ogc.bbr.examples.transforms.visitor-pattern.profile` — Visitor pattern - Profile
+### `ogc.bbr.examples.transforms.pluggable-transforms.profile` — Pluggable transforms - Sensor reading message (profile)
 
 **Type:** schema
 
-A profile of 'Visitor pattern - Wrapper' whose payload is a 'Visitor pattern - Component' sensor reading. Its Markdown transform reuses the wrapper's transform and passes the component's transform as the payload transform.
+Start here for the 'Pluggable transforms' example: how a generic building block's transform can hand part of its work to a transform from another building block, so that profiles reuse transforms instead of copying them. This profile combines a generic message envelope with a sensor reading payload.
 
 ### `ogc.bbr.examples.feature.externalSchema` — External Schema (Smart Data Models)
 

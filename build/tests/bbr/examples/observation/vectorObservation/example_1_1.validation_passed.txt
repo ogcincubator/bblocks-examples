@@ -1,5 +1,4 @@
 Validation report for ogc.bbr.examples.observation.vectorObservation - Observation Result (Vector based on GeoPose)
-Generated 2026-12-02T17:27:40.096510+00:00
 === Files ===
 Using example_1_1.json from examples
 JSON-LD context is present - uplifting
@@ -16,18 +15,18 @@ Using SHACL closure graph sources (declared closures, ontologies and RDF data re
  - /github/workspace/_sources/observation/vectorObservation/ontology.ttl
 Validation result for https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/observation/shapes.shacl: no results
 Focus nodes for https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/observation/shapes.shacl:
- - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: _:Nb2e8fbf1f6054745aeb5a2ad243b5544
- - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*
  - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: *none*
+ - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: _:cb200e936938290926ad77f5a4c1e3881ef54f062427bac2dcdf42d2914360872dd
+ - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*
 
 Validation result for https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl: no results
 Focus nodes for https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl:
- - Shape <https://www.ogc.org/rules/sosa/#testResult>: _:Nb2e8fbf1f6054745aeb5a2ad243b5544
  - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: *none*
  - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: *none*
- - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: _:Nb2e8fbf1f6054745aeb5a2ad243b5544
+ - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: _:cb200e936938290926ad77f5a4c1e3881ef54f062427bac2dcdf42d2914360872dd
+ - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: _:cb200e936938290926ad77f5a4c1e3881ef54f062427bac2dcdf42d2914360872dd
+ - Shape <https://www.ogc.org/rules/sosa/#testResult>: _:cb200e936938290926ad77f5a4c1e3881ef54f062427bac2dcdf42d2914360872dd
  - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: *none*
- - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: _:Nb2e8fbf1f6054745aeb5a2ad243b5544
 
 === End SHACL ===
 

@@ -21,7 +21,7 @@
   "group": "Validation & Transforms",
   "shaclShapes": {},
   "sourceFiles": "https://ogcincubator.github.io/bblocks-examples/_sources/validators/validator-plugins/",
-  "validationPassed": true,
+  "validationPassed": false,
   "testOutputs": "https://github.com/ogcincubator/bblocks-examples/blob/master/build/tests/bbr/examples/validators/validator-plugins/",
   "description": "This building block demonstrates the three sample validator plugins:\n\n- **ZipValidator** \u2014 verifies ZIP archive integrity using Python's stdlib `zipfile`.\n- **WktValidator** \u2014 validates WKT geometry syntax and topology using [Shapely](https://shapely.readthedocs.io/).\n- **XsdValidator** \u2014 validates XML/GML documents against XSD schemas declared as bblock validation resources.\n\nThese plugins are loaded from the [`bbplugin-sample-validators`](https://github.com/ogcincubator/bblocks-sample-validator-plugins) package via the `plugins.validators` entry in `bblocks-config.yaml`.",
   "examples": [

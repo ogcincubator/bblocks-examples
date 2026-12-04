@@ -1,0 +1,88 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.examples.transforms.pluggable-transforms.profile",
+  "name": "Pluggable transforms - Sensor reading message (profile)",
+  "highlighted": true,
+  "abstract": "Start here for the 'Pluggable transforms' example: how a generic building block's transform can hand part of its work to a transform from another building block, so that profiles reuse transforms instead of copying them. This profile combines a generic message envelope with a sensor reading payload.",
+  "status": "under-development",
+  "dateTimeAddition": "2026-12-02T00:00:00Z",
+  "itemClass": "schema",
+  "version": "0.1",
+  "dateOfLastChange": "2026-12-04",
+  "isProfileOf": [
+    "ogc.bbr.examples.transforms.pluggable-transforms.wrapper"
+  ],
+  "maturity": "development",
+  "scope": "unstable",
+  "tags": [
+    "transforms",
+    "examples",
+    "profiles"
+  ],
+  "group": "Transform patterns",
+  "shaclShapes": {},
+  "dependsOn": [
+    "ogc.bbr.examples.transforms.pluggable-transforms.component",
+    "ogc.bbr.examples.transforms.pluggable-transforms.wrapper"
+  ],
+  "schema": {
+    "application/yaml": "https://ogcincubator.github.io/bblocks-examples/build/annotated/bbr/examples/transforms/pluggable-transforms/profile/schema.yaml",
+    "application/json": "https://ogcincubator.github.io/bblocks-examples/build/annotated/bbr/examples/transforms/pluggable-transforms/profile/schema.json"
+  },
+  "sourceSchema": "https://ogcincubator.github.io/bblocks-examples/_sources/transforms/pluggable-transforms/profile/schema.yaml",
+  "resolvedSchemaProperties": "https://ogcincubator.github.io/bblocks-examples/build/annotated/bbr/examples/transforms/pluggable-transforms/profile/resolvedProperties.json",
+  "sourceFiles": "https://ogcincubator.github.io/bblocks-examples/_sources/transforms/pluggable-transforms/profile/",
+  "validationPassed": true,
+  "testOutputs": "https://github.com/ogcincubator/bblocks-examples/blob/master/build/tests/bbr/examples/transforms/pluggable-transforms/profile/",
+  "transforms": [
+    {
+      "id": "to-markdown",
+      "description": "Renders the envelope and its sensor reading as Markdown by calling the wrapper's to-markdown transform with the component's to-markdown transform as its payload transform.\n",
+      "type": "python",
+      "inputs": {
+        "mediaTypes": [
+          {
+            "mimeType": "application/json",
+            "label": "JSON",
+            "defaultExtension": "json"
+          }
+        ]
+      },
+      "outputs": {
+        "mediaTypes": [
+          {
+            "mimeType": "text/markdown",
+            "defaultExtension": "md"
+          }
+        ]
+      },
+      "code": "render_envelope = get_transformer(\n    'ogc.bbr.examples.transforms.pluggable-transforms.wrapper', 'to-markdown')\noutput_data = render_envelope(\n    input_data,\n    source_mime_type='application/json',\n    extra_metadata={\n        'payload_transform': [\n            'ogc.bbr.examples.transforms.pluggable-transforms.component', 'to-markdown',\n        ],\n    },\n)\n"
+    }
+  ],
+  "description": "This building block is the entry point to a three-block example of **pluggable transforms**: a way\nfor a generic building block's transform to hand part of its work to a transform that another\nbuilding block provides. This is relevant when you write building blocks and their transforms;\nthe data itself is not affected.\n\n## The problem\n\nMany building blocks are generic containers: they define a fixed structure and leave one part\nopen, to be filled in by something more specific. We call such a building block a **wrapper**.\nA message envelope is a typical case: it always has a message ID, a timestamp and a sender, but\nwhat it carries (its *payload*) can be anything: a sensor reading, an alert, an invoice. The\nspecific content that goes in the open part, such as a sensor reading, is defined in its own\nbuilding block, which we call a **component**. Specific kinds of messages, such as \"a message\ncarrying a sensor reading\", are then defined as **profiles** of the wrapper: more specific\nversions of it that say what the payload must be.\n\nNow suppose we want a transform that turns messages into a human-readable Markdown document:\n\n- The wrapper's transform can render the envelope fields, but it can't know how to render the\n  payload, because the envelope doesn't know what its payload will be.\n- The component may already have its own transform that renders a sensor reading nicely, but it\n  knows nothing about envelopes.\n- The profile could have a transform that renders both, but writing it from scratch means\n  copying the envelope's rendering logic into every profile, and keeping all the copies in step\n  whenever it changes.\n\nWhat we want is for the profile to say: *render the envelope the usual way, and use the sensor\nreading's transform for the payload*.\n\n## The idea\n\nThe wrapper's transform takes, as a parameter, **which transform to use for the payload**. It\nrenders what it knows about (the envelope fields) and, when it reaches the payload, calls the\ntransform it was given. The profile's transform then has almost nothing to do: it calls the\nwrapper's transform and tells it to use the component's transform for the payload.\n\nA familiar comparison is a form letter: the template has the fixed text and the layout, and\nleaves a blank where the specific content goes. Whoever uses the template decides what goes in the\nblank. Here the wrapper's transform is the template, and the blank is filled in by calling\nanother transform. (Programmers will recognize this as passing a function as a parameter, or\ndependency injection.)\n\nThis way, each building block keeps the knowledge that belongs to it:\n\n| Building block | Knows how to render | Knows about the others? |\n| --- | --- | --- |\n| [Wrapper](bblocks://ogc.bbr.examples.transforms.pluggable-transforms.wrapper) (the message envelope) | Envelope fields | No: it only knows *that* a payload transform may be given |\n| [Component](bblocks://ogc.bbr.examples.transforms.pluggable-transforms.component) (the sensor reading) | A sensor reading | No |\n| Profile (this one: a message carrying a sensor reading) | Nothing by itself | Yes: it connects the other two |\n\n## Walkthrough\n\nThis building block's example is a message carrying a sensor reading:\n\n```json\n{\n  \"messageId\": \"msg-0002\",\n  \"sentAt\": \"2026-12-02T10:20:00Z\",\n  \"sender\": \"gateway-01\",\n  \"payload\": {\n    \"station\": \"ST-042\",\n    \"temperature\": 18.5,\n    \"humidity\": 62\n  }\n}\n```\n\nWhen the profile's `to-markdown` transform runs on it, three transforms work together:\n\n1. The profile's transform calls the wrapper's transform, telling it to use the component's\n   transform for the payload.\n2. The wrapper's transform renders the message ID, date and sender, then calls the component's\n   transform on the payload. It also tells it which heading level to use, so the reading's\n   heading sits one level below the message's.\n3. The component's transform renders the reading as a table, and the wrapper inserts it below\n   the envelope fields.\n\nThe result is a single Markdown document:\n\n```markdown\n# Message msg-0002\n\n- **Sent at:** 2026-12-02T10:20:00Z\n- **Sender:** gateway-01\n\n## Sensor reading\n\n| Property | Value |\n| --- | --- |\n| Station | ST-042 |\n| Temperature | 18.5 \u00b0C |\n| Relative humidity | 62 % |\n```\n\nThe first part (down to the sender) comes from the wrapper's transform, and the table from the\ncomponent's. You can also see each of those transforms on its own, in the examples of the\n[wrapper](bblocks://ogc.bbr.examples.transforms.pluggable-transforms.wrapper) and the\n[component](bblocks://ogc.bbr.examples.transforms.pluggable-transforms.component).\n\n## For transform authors\n\nThe rest of this page explains how to build this yourself. If you only wanted the general idea,\nyou can stop here.\n\n### How it works\n\nEvery building block has an ID (this one's is\n`ogc.bbr.examples.transforms.pluggable-transforms.profile`), and each of its transforms has an ID\nof its own within it (here, `to-markdown`). A transform can call any transform of any building\nblock in the same register (the published collection of building blocks), or in the registers it\nimports, with `get_transformer(bblockId, transformId)` in Python, or\n`getTransformer(bblockId, transformId)` in Node. The returned function takes the input content,\nplus optional *extra metadata*: named values that the called transform can read.\n\nThe payload transform is passed to the wrapper in that extra metadata **by reference**: as a\n`[bblockId, transformId]` pair (its name, so to speak), not as the function itself. The wrapper\nlooks it up with `get_transformer` when it reaches the payload. This means the transforms don't\nneed to be written in the same programming language: here, the wrapper and profile transforms\nare Python and the component transform is Node.\n\nIn terms of IDs, the walkthrough above is this chain of calls (`a:b` is transform `b` of building\nblock `a`):\n\n```\nprofile:to-markdown         (calls the wrapper, passing payload_transform = [component, to-markdown])\n  \u2514\u2500 wrapper:to-markdown       (renders the envelope; calls the component for the payload, passing heading_level = 2)\n       \u2514\u2500 component:to-markdown   (renders the reading as a table)\n```\n\nThe profile's transform is just this call:\n\n```python\nrender_envelope = get_transformer('ogc.bbr.examples.transforms.pluggable-transforms.wrapper', 'to-markdown')\noutput_data = render_envelope(\n    input_data,\n    source_mime_type='application/json',\n    extra_metadata={\n        'payload_transform': ['ogc.bbr.examples.transforms.pluggable-transforms.component', 'to-markdown'],\n    },\n)\n```\n\nHere, `input_data` is the document being transformed (the message), `source_mime_type` says what\nformat it is in (JSON), and `extra_metadata` tells the wrapper which transform to use for the\npayload.\n\n### Applying the pattern\n\n**In the wrapper building block:**\n\n1. Leave the generic part open in the schema (here, `payload` accepts any value).\n2. In its transform, handle the fixed part, and read a reference from a metadata entry (here,\n   `payload_transform`) to process the generic part with `get_transformer`.\n3. Provide a fallback for when no reference is given, so the transform still works on the\n   wrapper's own examples.\n4. Document the *contract* that a payload transform must follow: what input it gets, what extra\n   metadata it receives, and what it must return. Nothing checks this automatically; it is an\n   agreement between transforms, so it must be written down. See the\n   [wrapper's contract](bblocks://ogc.bbr.examples.transforms.pluggable-transforms.wrapper) for\n   an example.\n\n**In the component building block:**\n\n1. Write a transform to the same output format that follows the wrapper's contract. If the\n   component's own documents have the same shape as the wrapper's generic part, the same\n   transform serves both purposes, as it does here.\n\n**In the profile building block:**\n\n1. In its `bblock.json`, list the wrapper under `isProfileOf`, which declares this building\n   block a profile of the wrapper.\n2. In its schema, say what the generic part must be. This building block's schema uses JSON\n   Schema's `allOf` (\"must match all of these\") to combine two things: the wrapper's schema, and\n   a rule saying that `payload` must match the component's schema. Both are referenced with\n   `$ref`, so nothing is copied; see this building block's schema for the exact form.\n3. Add a transform that calls the wrapper's transform with the component's transform as the\n   reference, as shown above.\n\n### Things to keep in mind\n\n- **The payload transform also runs on its own.** A transform runs automatically on every\n  example of its building block whose format (media type, such as `application/json`) is one it\n  accepts as input, and there is no way to mark a transform as \"only for use by\n  other transforms\". Here this is what we want, since the component's transform is useful on\n  standalone readings. If the generic part had a different shape from the component's own\n  documents, a separate transform for it would also run (and probably fail) on the component's\n  examples.\n- **Only pass plain data through extra metadata**: text, numbers, lists, and the like. The\n  called transform may run as a separate program (for example, a Node transform called from a\n  Python one), so the values are converted to JSON on the way. That is also why the payload\n  transform is passed by its IDs and not as a function.\n- **More than one generic part** works the same way: use one metadata entry per part, or a map of\n  references.\n- **Nesting works too.** The wrapper's transform follows its own contract (it honors\n  `heading_level`), so it can itself be plugged into another wrapper's payload: for example, to\n  render a message forwarded inside another message.\n",
+  "examples": [
+    {
+      "title": "Envelope carrying a sensor reading",
+      "content": "The `to-markdown` transform output combines both building blocks: the envelope section\ncomes from the wrapper's transform, and the sensor reading table (one heading level\ndown) from the component's transform.\n",
+      "snippets": [
+        {
+          "language": "json",
+          "url": "https://ogcincubator.github.io/bblocks-examples/build/tests/bbr/examples/transforms/pluggable-transforms/profile/example_1_1.json",
+          "transformResults": {
+            "to-markdown": {
+              "success": true,
+              "sizeBytes": 213,
+              "url": "https://ogcincubator.github.io/bblocks-examples/build/tests/bbr/examples/transforms/pluggable-transforms/profile/transforms/example_1_1.to-markdown.md"
+            }
+          },
+          "sizeBytes": 181,
+          "code": "{\n  \"messageId\": \"msg-0002\",\n  \"sentAt\": \"2026-12-02T10:20:00Z\",\n  \"sender\": \"gateway-01\",\n  \"payload\": {\n    \"station\": \"ST-042\",\n    \"temperature\": 18.5,\n    \"humidity\": 62\n  }\n}\n"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ndescription: A message envelope whose payload is a sensor reading.\nallOf:\n- $ref: https://ogcincubator.github.io/bblocks-examples/build/annotated/bbr/examples/transforms/pluggable-transforms/wrapper/schema.yaml\n- type: object\n  properties:\n    payload:\n      $ref: https://ogcincubator.github.io/bblocks-examples/build/annotated/bbr/examples/transforms/pluggable-transforms/component/schema.yaml\nx-bblocks-metadata:\n  itemIdentifier: ogc.bbr.examples.transforms.pluggable-transforms.profile\n  register: https://ogcincubator.github.io/bblocks-examples/build/register.json\n  version: '0.1'\n  dateOfLastChange: '2026-12-04'\n",
+  "gitRepository": "https://github.com/ogcincubator/bblocks-examples",
+  "gitPath": "_sources/transforms/pluggable-transforms/profile"
+}
