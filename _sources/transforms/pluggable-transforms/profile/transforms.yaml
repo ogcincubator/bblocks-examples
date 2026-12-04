@@ -13,13 +13,13 @@ transforms:
           defaultExtension: md
     code: |
       render_envelope = get_transformer(
-          'ogc.bbr.examples.transforms.visitor-pattern.wrapper', 'to-markdown')
+          'ogc.bbr.examples.transforms.pluggable-transforms.wrapper', 'to-markdown')
       output_data = render_envelope(
           input_data,
           source_mime_type='application/json',
           extra_metadata={
               'payload_transform': [
-                  'ogc.bbr.examples.transforms.visitor-pattern.component', 'to-markdown',
+                  'ogc.bbr.examples.transforms.pluggable-transforms.component', 'to-markdown',
               ],
           },
       )

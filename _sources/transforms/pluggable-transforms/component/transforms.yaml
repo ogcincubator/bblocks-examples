@@ -2,7 +2,7 @@ transforms:
   - id: to-markdown
     description: >
       Renders a sensor reading as a Markdown table. Follows the payload transform contract of
-      'Visitor pattern - Wrapper': reads a JSON reading and honors the optional "heading_level"
+      'Pluggable transforms - Message envelope (wrapper)': reads a JSON reading and honors the optional "heading_level"
       metadata entry, so it can be used both standalone and as the wrapper's payload transform.
       Written in Node to show that the payload transform does not need to share the wrapper's
       language.

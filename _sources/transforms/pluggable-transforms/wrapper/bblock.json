@@ -1,0 +1,17 @@
+{
+  "name": "Pluggable transforms - Message envelope (wrapper)",
+  "abstract": "A generic message envelope whose payload is left open. Its Markdown transform renders the envelope and hands the payload to another transform, chosen by a profile (or any other caller). Part of the 'Pluggable transforms' example, explained in 'Pluggable transforms - Sensor reading message (profile)'.",
+  "status": "under-development",
+  "dateTimeAddition": "2026-12-02T00:00:00Z",
+  "itemClass": "schema",
+  "version": "0.1",
+  "dateOfLastChange": "2026-12-02",
+  "maturity": "development",
+  "scope": "unstable",
+  "tags": [
+    "transforms",
+    "examples",
+    "profiles"
+  ],
+  "group": "Transform patterns"
+}

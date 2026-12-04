@@ -32,7 +32,7 @@ transforms:
       payload_json = json.dumps(doc.get('payload'), indent=2)
       payload_transform = meta.get('payload_transform')
       if payload_transform:
-          # The visitor: a transform chosen by the caller, looked up by reference.
+          # The pluggable part: a transform chosen by the caller, looked up by reference.
           bblock_id, transform_id = payload_transform
           render_payload = get_transformer(bblock_id, transform_id)
           payload_md = render_payload(

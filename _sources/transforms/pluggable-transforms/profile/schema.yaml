@@ -1,8 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 description: A message envelope whose payload is a sensor reading.
 allOf:
-  - $ref: bblocks://ogc.bbr.examples.transforms.visitor-pattern.wrapper
+  - $ref: bblocks://ogc.bbr.examples.transforms.pluggable-transforms.wrapper
   - type: object
     properties:
       payload:
-        $ref: bblocks://ogc.bbr.examples.transforms.visitor-pattern.component
+        $ref: bblocks://ogc.bbr.examples.transforms.pluggable-transforms.component

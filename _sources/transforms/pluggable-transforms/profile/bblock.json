@@ -1,0 +1,21 @@
+{
+  "name": "Pluggable transforms - Sensor reading message (profile)",
+  "highlighted": true,
+  "abstract": "Start here for the 'Pluggable transforms' example: how a generic building block's transform can hand part of its work to a transform from another building block, so that profiles reuse transforms instead of copying them. This profile combines a generic message envelope with a sensor reading payload.",
+  "status": "under-development",
+  "dateTimeAddition": "2026-12-02T00:00:00Z",
+  "itemClass": "schema",
+  "version": "0.1",
+  "dateOfLastChange": "2026-12-02",
+  "isProfileOf": [
+    "bblocks://ogc.bbr.examples.transforms.pluggable-transforms.wrapper"
+  ],
+  "maturity": "development",
+  "scope": "unstable",
+  "tags": [
+    "transforms",
+    "examples",
+    "profiles"
+  ],
+  "group": "Transform patterns"
+}
